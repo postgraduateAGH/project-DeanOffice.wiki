@@ -50,7 +50,7 @@ Funkcjonalności  przypisywane pracownikowi administracyjnemu:
 * możliwość wprowadzenia oraz modyfikacji danych użytkowników (studentów, prowadzących)
 * możliwość generowania raportów
 
-Funkcjonalności przypisywane prowadzącego:
+Funkcjonalności przypisywane prowadzącemu:
 * możliwosć wprowadzenia ocen dla poszczególnych studentów
 * możliwość wprowadzenia obecności na zajęciach
 
