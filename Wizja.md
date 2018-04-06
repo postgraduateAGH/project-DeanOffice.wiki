@@ -66,7 +66,7 @@ System jest przyjazny użytkownikowi, umożliwia intuicyjne nawigowanie po zakł
 System jest kompatybilny z najbardziej popularnymi przeglądarkami internetowymi tj. Mozilla Firefox, Internet Explorer, Chrome (należy dopytać klienta o inne przeglądarki)
 
 ## 7. Inne wymagania
-Aktualnie nie zidentyfikowano dodatowych wymagań innych niż wymienione w pkt. 5 i 6.
+Aktualnie nie zidentyfikowano dodatkowych wymagań innych niż wymienione w pkt. 5 i 6.
 
 ### 7.1. Stosowane standardy
 TODO
