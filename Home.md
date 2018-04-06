@@ -4,7 +4,7 @@ Zespół w składzie:
 * Olimp Bockowski bockowsk@student.agh.edu.pl
 * Jan Jankowski jan.jankowski91@gmail.com
 * Marcin Micek email
-* Paweł Krentowski email
+* Paweł Krentowski pawelkrentowski@gmail.com
 * Paweł Chodkiewicz email
 
 Dokumenty RUP:
