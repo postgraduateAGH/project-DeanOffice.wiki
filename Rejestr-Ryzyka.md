@@ -8,8 +8,8 @@ Celem poniższego dokumentu jest przedstawienie potencjalnych ryzyk związanych 
 
 ## 2. Ryzyko
 
- LP | Symptomy | prawdopodobnieństwo wystąpienia | Skutki i stopień zagrożenia | Przeciwdziałanie | Owner |
- ---|----------|---------------------------------|-----------------------------|------------------|-------|
+ LP | Symptomy | prawdopodobnieństwo | skutk/stopień zagrożenia | Przeciwdziałanie | Owner |
+ :-:|----------|:-------------------:|-----------------------------|------------------|-------|
 |1| ograniczenia zasobowe uniemożliwiające dostarczenia produktu zgodnego z wymaganiami klienta w określonym czasie |  70%  | niemożność dostarczenia produktu w całości, Wysokie | Ustalenie z Klientem proriorytetów danych funkcjonalności, dostarczanie podstawowych funkcjonalności i stopniowe dokładanie kolejnych | Project Manager |
 |2| niewystarczająca znajomość technologii wykorzystywanej do wdrożenia systemu |  50%   |  niedostarczenie działającego produktu, Wysokie  | przygotowanie planu awaryjnego, który pokryje podstawowe funkcjonalności | Developer |
 |3| absencja poszczególnych członków zespołów, brak zaangażowania w pracę |  20%  |opóźnienia w pracy,  Niskie | Zadania przypisane do danej osoby są przeniesione na inną| Project Manager |
