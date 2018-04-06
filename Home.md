@@ -1,3 +1,4 @@
+### Dziekanat ### 
 Welcome to the Dziekanat wiki!
 Zespół w składzie:
 * Katarzyna Kalista (katarzynakalista@wp.pl)
