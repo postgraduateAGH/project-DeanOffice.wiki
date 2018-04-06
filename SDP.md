@@ -34,7 +34,7 @@ Celem niniejszego dokumentu jest wyznaczenie ról poszczególnych uczestników p
 Plan testów zakłada zwiększenie jakości dostarczonego oprogramowania oraz zapewnienie niezawodności jego wykonania.
 
 ### 4.1 Wstęp
-Żaden programista nie pisze bezbłędnego kodu. Jednym z kluczowych elementów poprawnie wykonanego oprogramowania jest sprawdzenie jego działania przed dostarczeniem go do szerszej grupy odbiorców. W tym celu wykonywane są różne rodzaje testów, zaczynając od jednostkowych, po funkcjonalne, alfa, beta aż po systemowe czy też kończąc na testach alfa i beta.
+Żaden programista nie pisze bezbłędnego kodu. Jednym z kluczowych elementów poprawnie wykonanego oprogramowania jest sprawdzenie jego działania przed dostarczeniem go do szerszej grupy odbiorców. W tym celu wykonywane są różne rodzaje testów, zaczynając od jednostkowych, po funkcjonalne i systemowe czy też kończąc na testach alfa i beta.
 
 ### 4.2 Cel testów
 Celem testów jest zmniejszenie kosztów wykonania projektu poprzez jak najwcześniejsze znalezienie błędu w oprogramowaniu.
@@ -53,7 +53,7 @@ Warto pamiętać o korzyściach testowania aplikacji:
 
 Testowanie jest złożonym procesem podzielonym na poziomy testów. Każdy poziom wpasowuje się w kolejne fazy procesu tworzenia oprogramowania.
 
-Wiele źródeł opisuje poziomy testów, ale pierwszy źródłem podzielenia testowania na poziomy wydaje się być model V. To w nim zdefiniowano poziomy wytwarzania oprogramowania i zmapowano na nie poziomy weryfikacji.
+Wiele źródeł opisuje poziomy testów, ale pierwszym źródłem podzielenia testowania na poziomy wydaje się być model V. To w nim zdefiniowano poziomy wytwarzania oprogramowania i zmapowano na nie poziomy weryfikacji.
 
 W publikacjach ISTQB wyróżniamy poszczególne poziomy testów:
 
