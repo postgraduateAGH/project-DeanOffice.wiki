@@ -1,1 +1,90 @@
-Wizja
+# Wizja # 
+
+##Autorzy##:
+* Katarzyna Kalista
+
+##1. Wstęp##
+Celem niniejszego dokumentu jest ogólne nakreślenie i scharakteryzowanie wymagań stawianych systemowi ze względu na jego przeznaczenie i sposób użycia, a także określenie najważniejszych założeń jego realizacji. Wszelkie decyzje implementacyjne nie są tu podejmowane i opisane zostaną w następnych dokumentach.
+
+###1.1. Słownik###
+**Pojęcie** -  Definicja
+
+##2. Problem##
+
+###2.1. Opis problemu###
+
+Aktualne rozwiązania systemowe w dziekanacie wpływają  na trzech graczy / użytkowników:
+- **pracownik administracyjny** (administrator) jest przytłoczony ilością obowiązków np.: wprowadzaniem danych prowadzących oraz studentów, przygotowywaniem raportów itd.
+- **student** (student) nie ma wglądu do swoich ocen/obecności. Jeśli chce uzyskać informację musi pojawić się na uczelni, co w przypadku studentów spoza miasta jest szczególnie problematyczne.
+- **prowadzący** (lecturer) potrzebuje prostszego sposobu na komunikację ze studentami i ewidencję ocen. 
+
+###2.2. Przyczyna###
+Dotychczasowe formy rejestrowania danych m.in. arkusze kalkulacyjne czy dokumentacja w wersji papierowej nie spełnia oczekiwań żadnej ze stron. Ze względu na znaczącą liczbę studentów pracownicy nie są w stanie zapewnić wysokiej jakości danych bez błędów czy duplikatów.
+
+###2.3. Rozwiązanie###
+W celu uniknięcia aktualnych problemów zdecydowano na wprowadzenie systemu dziekanatowego, który, w swojej końcowej wersji ma spełniać oczekiwania wszystkich wspomnianych użytkowników.
+
+##3. Opis użytkownika i zewnętrznych podsystemów##
+Przewidziano trzy typy użytkowników:
+- **Pracownik administracyjny** (administrator), posiadający uprawnienia wprowadzania, modyfikacji danych, generowania raportów
+- **Prowadzący** (lecturer), z uprawnieniami wprowadzania danych m.in. ocen cząstkowych, końcowych oraz odnotowywania obecności
+- **Student** (student), uprawniony do odczytu danych (w tym wypadku swoich ocen oraz obecności na zajęciach)
+System dziekanatowy będzię w przyszłości połączony z zewnętrznym systemem do obsługi poczty elektronicznej. Funkcjonalność ta otrzymała niski priorytet i będzie wdrażana w 
+
+##4. Opis produktu##
+System wspomagania dziekanatu obsługiwany jest przez pracowników administracyjnych którzy wprowadzają dane prowadzących, studentów z podziałem na kierunki, lata, grupy dziekanatowe i laboratoryjne. Okresem rozliczeniowym jest semestr. Po zamknięciu semestru student przechodzi na kolejny semestr w trybie normalnym lub warunkowym, może otrzymać urlop bądź powtarzać rok. Prowadzący rejestruje w systemie fakt przeprowadzenia zajęć i wpisuje oceny cząstkowe dla studentów. Rejestruje również obecność. Prowadzący ma obowiązek przeprowadzić egzaminy czy też zaliczenia końcowe zgodnie z parametrami przedmiotu. Wystawia również ocenę końcową biorąc pod uwagę wszystkie semestry na których był prowadzony dany przedmiot. Student może za pomocą systemu poznawać własne oceny, sprawdzać swoje obecności itp. Istnieje też możliwość wysyłania mailingów od prowadzących bądź użytkowników do wybranych grup studentów. System umożliwia wydruki odpowiednich raportów.
+
+###4.1. Ogólne spojrzenie na produkt###
+System dziekanatowy jest aplikacją webową, składającą się z trzech modułów, odpowiadających trzem rodzajom użytkowników (pracownik administracyjny, prowadzący, student). Każdy z użytkowników może wykonywać innego rodzju operacje. Więcej informacji nt. funkcjonalności i wymagań opisano w punkcie 5. i 6. Poniższego dokumentu.
+
+###4.2. Założenia i zależności##
+System ma zastąpić aktualnie obowiązujące rozwiązanie, przez co znacząco zmniejszy się ilość pracy manualnej.
+System umożliwia danemu użytkownikowi korzystanie z funkcjonalności przypisanych do jego profilu np. student nie będzie miał możliwości wprowadzania danych innych studentów i prowadzących.
+System udostępnia funkcjonalności tylko zalogowanym użytkownikom.
+System zapewnia bezpieczeństwo danych oraz użytkowników.
+System z założenia ma być intuicyjny i prosty w obsłudze.
+
+##5. Wymagania funkcjonalne i ich priorytety##
+Poniżej umieszczono podsumowanie sugerowanych funkcjonalności, z podziałem na użytkowników. Kolejnym krokiem jest ustalenie z Klientem ich priorytetów.
+Funkcjonalności  przypisywane pracownikowi administracyjnemu: 
+* możliwość wprowadzenia oraz modyfikacji danych użytkowników (studentów, prowadzących)
+* możliwość generowania raportów
+
+Funkcjonalności przypisywane prowadzącego:
+* możliwosć wprowadzenia ocen dla poszczególnych studentów
+* możliwość wprowadzenia obecności na zajęciach
+
+Funkcjonalności przypisywane studentowi:
+- możliwość sprawdzenia ocen oraz obecności z poszczególnych przedmiotów
+
+Możliwość wysyłania wiadomości email to funkcjonalność przewidziana dla wszystkich profili użytkownika, jednak ze względu na niski priorytet zostanie wprowadzona po spełnieniu powyższych wymagań.
+
+##6. Wymagania jakościowe##
+System jest w stanie obsłużyć dużą ilość użytkowników w tym samym czasie. (należy dopytać klienta o liczby)
+System zapewnia stabilną pracę w czasie sesji użytkownika, bez zakłóceń, bezpodstawnego przerwania połączenia itd.
+System jest przyjazny użytkownikowi, umożliwia intuicyjne nawigowanie po zakładkach
+System jest kompatybilny z najbardziej popularnymi przeglądarkami internetowymi tj. Mozilla Firefox, Internet Explorer, Chrome (należy dopytać klienta o inne przeglądarki)
+
+##7. Inne wymagania##
+Aktualnie nie zidentyfikowano dodatowych wymagań innych niż wymienione w pkt. 5 i 6.
+
+###7.1. Stosowane standardy###
+Jakiś pomysł?? 
+
+###7.2. Wymagania systemowe i technologiczne###
+TODO
+
+##8. Wymagania stawiane dokumentacji##
+Dokumentacja ma opisywać zagadnienia w sposób zrozumiały dla odbiorcy. Dokumentacja może być modyfikowana w razie potrzeby w celu odzwierciedlenia aktualnego stanu projektu oraz wymagań Klienta.
+
+###8.1. Podręcznik użytkownika###
+Przykład (do poprawienia)
+  * Prosta instrukcja użytkowania dla pracowników dziekanatu (dodawanie użytkowników, nadawanie uprawnien)
+  * Prosty interfejs  nie wymagający podręcznika dla pozostałych użytkowników
+
+###8.2. Podręcznik instalacji i konfiguracji###
+Zespół dostarczający oprogramowanie jest odpowiedzialny za instalację systemu u Klienta. W zależności od oczekiwań Klienta system może być utrzymywany przez dostawcę oprogramowania lub przez administratorów systemów uczelnianych (należy skonsultować z Klientem).
+W przypadku wybrania drugiej opcji, odpowiedni podręcznik zostanie zaprezentowany przed ostateczną instalacją systemu.
+
+###8.3. Dokumentacja techniczna###
+TODO
