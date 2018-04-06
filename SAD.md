@@ -31,3 +31,4 @@ Logiczny widok systemu sklada się z trzech komponentów:
 ## 4. Model implementacji
 
 ## 5. Model wdrożenia
+Opsiuje różne fizyczne komponenty potrzebne do skonfigurowania platformy. Dodatkowo jest odpisana realizacja zadań przez poszczegolne komponenty. 
