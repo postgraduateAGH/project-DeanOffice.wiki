@@ -8,8 +8,8 @@ Zespół w składzie:
 * Paweł Chodkiewicz email
 
 Dokumenty RUP:
-* Wizja
-* Rejestr Ryzyka
-* SDP
-* Specyfikacja Wymagan
-* SAD
+* [**Wizja**](https://github.com/MWO-team2/Dziekanat/wiki/Wizja)
+* [**Rejestr Ryzyka**](https://github.com/MWO-team2/Dziekanat/wiki/Rejestr-Ryzyka)
+* [**SDP**](https://github.com/MWO-team2/Dziekanat/wiki/SDP)
+* [**Specyfikacja Wymagan**](https://github.com/MWO-team2/Dziekanat/wiki/Specyfikacja-Wymagan)
+* [**SAD**](https://github.com/MWO-team2/Dziekanat/wiki/SAD)
