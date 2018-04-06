@@ -69,7 +69,7 @@ System jest kompatybilny z najbardziej popularnymi przeglądarkami internetowymi
 Aktualnie nie zidentyfikowano dodatowych wymagań innych niż wymienione w pkt. 5 i 6.
 
 ### 7.1. Stosowane standardy
-Jakiś pomysł?? 
+TODO
 
 ### 7.2. Wymagania systemowe i technologiczne
 TODO
