@@ -87,4 +87,8 @@ Zespół dostarczający oprogramowanie jest odpowiedzialny za instalację system
 W przypadku wybrania drugiej opcji, odpowiedni podręcznik zostanie zaprezentowany przed ostateczną instalacją systemu.
 
 ### 8.3. Dokumentacja techniczna
-TODO
+Przykładowa dokumentacja tworzona podczas poszczególnych faz projektu:
+  * Specyfikacja software'owa
+  * Szczegółowa koncepcja software'owa
+  * Testy jednostkowe
+  * Fazy testów software'owych
