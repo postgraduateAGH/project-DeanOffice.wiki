@@ -6,7 +6,7 @@ Zespół w składzie:
 * Jan Jankowski (jan.jankowski91@gmail.com)
 * Marcin Micek (marcin.micek@gmail.com)
 * Paweł Krentowski (pawelkrentowski@gmail.com)
-* Paweł Chodkiewicz email
+* Paweł Chodkiewicz (pawel.j.chodkiewicz@gmail.com)
 
 Dokumenty RUP:
 * [**Wizja**](https://github.com/MWO-team2/Dziekanat/wiki/Wizja)
