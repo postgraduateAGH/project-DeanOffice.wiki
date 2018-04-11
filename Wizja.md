@@ -8,24 +8,33 @@ Celem niniejszego dokumentu jest ogólne nakreślenie i scharakteryzowanie wymag
 
 ### 1.1. Słownik
 **Pojęcie** -  Definicja
+* **Pracownik administracyjny** - Pracownik administracyjny koordynuje wszelkie czynności związane z bezusterkowym funkcjonowaniem dziekanatu. Zajmuje się konfiguracją systemu polegającą na wprowadzaniu danych studentów, prowadzących, przypisywaniu studentów do grup, lat, kierunków itp.
+* **Prowadzący** - Wykładowca akademicki. Posiada dostęp do sytemu. Posiada uprawnienia do zapisywania  ocen i informacji na temat obecności studentów na zajęciach.
+* **Student** - Osoba kształcąca się na uczelni. Posiada dostęp do systemu. Posiada uprawnienia do odczytywania swoich ocen i informacji na temat obecności na zajęciach
+// Grzesiek: Prowadzący oraz inni użytkownicy (pytanie o jakich użytkowników chodzi, przypuszczam, że o pracownikow administracyjnych) ma możliwość wysyłania mailingów od prowadzących bądź użytkowników do wybranych grup studentów//
+* **Kierunek** - 
+* **Rok akademicki** - Okres czasu nauki na uczelni wyższej //ML: Składa się z dwóch semestrów//
+* **Grupa dziekanatowa** - 
+* **Grupa laboratoryjna** - 
+* **Okres rozliczeniowy** - 
+* **Semestr** - Wyodrębniony okres w roku akademickim //ML: Jednostka czasu, w ktorej rozliczani sa studenci//
+* **Tryb normalny** - Informacja czy student zdobywa zaliczenie w okreslonym czasie i bez komplikacji. przeciwienstwo trybu warunkowego// Grzesiek: Tutaj nie jestem pewien, ale chyba warto dodać info, że student przechodzi tym samym na następny semestr. Podobnie chyba jest w trybie warunkowym. Student przechodzi na następny semestr warunkowo.Roman: mozna miec zaliczenie z przedmiotu i nie przechodzic na nastepny semestr. ja bym to zostawil ale do przedyskutowania//|
+* **Tryb warunkowy** - Informacja że student zdobywa wiedze np powtornie w wyniku nie uzyskania oceny pozytywnej podczas wczesniejszego semestru
+* **Urlop dziekański** - Czas wolny od świadczenia pracy przez pracownika lub czas wolny od pobierania nauki pobierany przez studenta
+* **Zajęcia** - 
+* **Ocena cząstkowa** - 
+* **Obecność** - Uczestnictwo w zajeciach wyrazone jako obecnosc obowiazkowa jak i nieobowiazkowa
+* **Egzamin** -
+* **Zaliczenie końcowe** - 
+* **Przedmiot** - Wyklad z zakresu okreslonego tematu np "Matematyki" //ML: Zależny od kierunku i specjalizacji. to chyba bardzo abstrakcyjne pojęcie // //UG: a nie lepiej: określona ilość zajec w sem/roku, dla których istnieje  jedna ocena koncowa//
+* **Ocena końcowa** - Sposób okreslenia zdobytej wiedzy przez Studenta z okreslonego przedmiotu w skali od 2 do 6
+* **Wydruk** - Odbitka uzyskana metodami druku np drukarka ploterem itp
+* **Raport** - Sprawozdanie z określonych prac lub czynności //ML:Dokument zawierający dane dotyczące studentów, przedmiotów etc.//
 
-***
-Pracownik administracyjny 
-Student
-|**Pojęcie**||**Definicja**|
-|Pracownik administracyjny||Pracownik administracyjny koordynuje wszelkie czynności związane z bezusterkowym funkcjonowaniem dziekanatu. Zajmuje się konfiguracją systemu polegającą na wprowadzaniu danych studentów, prowadzących, przypisywaniu studentów do grup, lat, kierunków itp.|
-|Student||Osoba kształcąca się na uczelni. Posiada dostęp do systemu. Posiada uprawnienia do odczytywania swoich ocen i informacji na temat obecności na zajęciach|
-|Prowadzący||Wykładowca akademicki. Posiada dostęp do sytemu. Posiada uprawnienia do zapisywania  ocen i informacji na temat obecności studentów na zajęciach. // Grzesiek: Prowadzący oraz inni użytkownicy (pytanie o jakich użytkowników chodzi, przypuszczam, że o pracownikow administracyjnych) ma możliwość wysyłania mailingów od prowadzących bądź użytkowników do wybranych grup studentów//|
-|Semestr||Wyodrębniony okres w roku akademickim //ML: Jednostka czasu, w ktorej rozliczani sa studenci//| 
-|Rok akademicki||Okres czasu nauki na uczelni wyzszej //ML: Składa się z 2óch semestrów//|
-|Raport||Sprawozdanie z określonych prac lub czynności //ML:Dokument zawierający dane dotyczące studentów, przedmiotów etc.//|
-|Wydruk||Odbitka uzyskana metodami druku np drukarka ploterem itp|
-|Urlop||Czas wolny od świadczenia pracy przez pracownika lub czas wolny od pobierania nauki pobierany przez studenta|
-|Przedmiot||Wyklad z zakresu okreslonego tematu np "Matematyki" //ML: Zależny od kierunku i specjalizacji. to chyba bardzo abstrakcyjne pojęcie // //UG: a nie lepiej: określona ilość zajec w sem/roku, dla których istnieje  jedna ocena koncowa//|
-|Ocena||Sposób okreslenia zdobytej wiedzy przez Studenta z okreslonego przedniotu w skali od 2 do 6
-|Obecność||Uczestnictwo w zajeciach wyrazone jako obecnosc obowiazkowa jak i nieobowiazkowa|
-|Tryb normalny||Informacja czy student zdobywa zaliczenie w okreslonym czasie i bez komplikacji. przeciwienstwo trybu warunkowego// Grzesiek: Tutaj nie jestem pewien, ale chyba warto dodać info, że student przechodzi tym samym na następny semestr. Podobnie chybe jest w trybie warunkowym. Student przechodzi na następny semestr warunkowo.Roman: mozna miec zaliczenie z przedmiotu i nie przechodzic na nastepny semestr. ja bym to zostawil ale do przedyskutowania//|
-|Tryb warunkowy||Informacja ze student zdobywa wiedze np powtornie w wyniku nie uzyskania oceny pozytywnej podczas wczesniejszego semestru|
+
+
+
+
 
 
 ## 2. Problem
