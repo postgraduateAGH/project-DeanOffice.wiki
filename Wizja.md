@@ -8,8 +8,10 @@ Celem niniejszego dokumentu jest ogólne nakreślenie i scharakteryzowanie wymag
 
 ### 1.1. Słownik
 **Pojęcie** -  Definicja
-> Pracownik administracyjny> 
-> Student> 
+
+***
+Pracownik administracyjny 
+Student
 |**Pojęcie**||**Definicja**|
 |Pracownik administracyjny||Pracownik administracyjny koordynuje wszelkie czynności związane z bezusterkowym funkcjonowaniem dziekanatu. Zajmuje się konfiguracją systemu polegającą na wprowadzaniu danych studentów, prowadzących, przypisywaniu studentów do grup, lat, kierunków itp.|
 |Student||Osoba kształcąca się na uczelni. Posiada dostęp do systemu. Posiada uprawnienia do odczytywania swoich ocen i informacji na temat obecności na zajęciach|
