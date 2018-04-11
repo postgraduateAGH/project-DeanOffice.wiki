@@ -6,12 +6,12 @@ Zgodnie z tym co się dowiedzieliśmy na ostatnim zjeździe, właściwie najważ
 
 Najlepiej byłoby się skupić na tych use case'ach żeby zaprezentować finalny projekt. Mając to na uwadze podzieliliśmy zadania:
 
-###Dokumenty:
+### Dokumenty:
 - Wizja: słownik - Marcin
 - Rejestr Ryzyka: skończone, Kasia dobra robota!
 - SDP: słownik, plan akceptacji produktu - Marcin
 - Specyfikacja wymagań: diagramy visual paradigm, opisy wymagań klienta, use i test case'y: Paweł i Paweł; mockupy graficzne do 3 najwazniejszych use case'ów: Kasia
 - SAD: Olimp większość napisał
 
-###Brakujące elementy:
+### Brakujące elementy:
 - SDP: Harmonogram, Podział Ról, Przygotowanie Zasobów Potrzebnych do Testowania
