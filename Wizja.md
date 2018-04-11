@@ -2,14 +2,16 @@
 
 ## Autorzy:
 * Katarzyna Kalista
+* Marcin Micek
 
 ## 1. Wstęp
 Celem niniejszego dokumentu jest ogólne nakreślenie i scharakteryzowanie wymagań stawianych systemowi ze względu na jego przeznaczenie i sposób użycia, a także określenie najważniejszych założeń jego realizacji. Wszelkie decyzje implementacyjne nie są tu podejmowane i opisane zostaną w następnych dokumentach.
 
 ### 1.1. Słownik
 **Pojęcie** -  Definicja
-* **Pracownik administracyjny** - Pracownik administracyjny koordynuje wszelkie czynności związane z bezusterkowym funkcjonowaniem dziekanatu. Zajmuje się konfiguracją systemu polegającą na wprowadzaniu danych studentów, prowadzących, przypisywaniu studentów do grup, lat, kierunków itp.
-* **Prowadzący** - Wykładowca akademicki. Posiada dostęp do sytemu. Posiada uprawnienia do zapisywania  ocen i informacji na temat obecności studentów na zajęciach.
+* **System wspomagania dziekanatu** - serwis internetowy pozwalający w łatwy i szybki sposób uzyskać aktualne informacje na temat przynależności studentów do określonych grup dziekanatowych i laboratoryjnych,  o prowadzących je wykładowcach, uzyskanych ocenach i obecnościach
+* **Pracownik administracyjny** - osoba, która odpowiada za zarządzanie i koordynowanie codziennej pracy dziekanatu. Do jej zadań należy m.in. wprowadzanie do systemu danych o prowadzących i studentach
+* **Prowadzący** - wykładowca, który otrzymał zlecenie dydaktyczne prowadzenia konkretnego typu i w pewnym wymiarze godzin zajęć dydaktycznych. Rejestruje on w systemie fakt przeprowadzenia zajęć i obecności studentów na tych zajęciach. Uzupełnia również oceny poszczególnych studentów.
 * **Student** - Osoba kształcąca się na uczelni. Posiada dostęp do systemu. Posiada uprawnienia do odczytywania swoich ocen i informacji na temat obecności na zajęciach
 // Grzesiek: Prowadzący oraz inni użytkownicy (pytanie o jakich użytkowników chodzi, przypuszczam, że o pracownikow administracyjnych) ma możliwość wysyłania mailingów od prowadzących bądź użytkowników do wybranych grup studentów//
 * **Kierunek** - 
@@ -20,7 +22,7 @@ Celem niniejszego dokumentu jest ogólne nakreślenie i scharakteryzowanie wymag
 * **Semestr** - Wyodrębniony okres w roku akademickim //ML: Jednostka czasu, w ktorej rozliczani sa studenci//
 * **Tryb normalny** - Informacja czy student zdobywa zaliczenie w okreslonym czasie i bez komplikacji. przeciwienstwo trybu warunkowego// Grzesiek: Tutaj nie jestem pewien, ale chyba warto dodać info, że student przechodzi tym samym na następny semestr. Podobnie chyba jest w trybie warunkowym. Student przechodzi na następny semestr warunkowo.Roman: mozna miec zaliczenie z przedmiotu i nie przechodzic na nastepny semestr. ja bym to zostawil ale do przedyskutowania//|
 * **Tryb warunkowy** - Informacja że student zdobywa wiedze np powtornie w wyniku nie uzyskania oceny pozytywnej podczas wczesniejszego semestru
-* **Urlop dziekański** - Czas wolny od świadczenia pracy przez pracownika lub czas wolny od pobierania nauki pobierany przez studenta
+* **Urlop dziekański** - przerwa w toku studiów trwająca semestr lub rok akademicki. Urlop (najczęściej z przyczyn ważnych np. urodzenie dziecka, ślub, choroba) udzielany jest na wniosek studenta. Student na urlopie dziekańskim zachowuje wszystkie przywileje prawne związane z posiadaniem legitymacji studenckiej (np. zniżki na bilety komunikacji miejskiej).
 * **Zajęcia** - 
 * **Ocena cząstkowa** - 
 * **Obecność** - Uczestnictwo w zajeciach wyrazone jako obecnosc obowiazkowa jak i nieobowiazkowa
