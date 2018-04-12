@@ -18,25 +18,19 @@ Celem niniejszego dokumentu jest ogólne nakreślenie i scharakteryzowanie wymag
 * **Grupa dziekanatowa** - zbiór studentów figurujących na wspólnej liście w dziekanacie, uczęszczających na te same zajęcia w tym samym czasie.
 * **Grupa laboratoryjna** - wydzielony z grupy dziekanatowej zbiór studentów, którzy przypisani są do tych samych zajęć laboratoryjnych.
 * **Okres rozliczeniowy** - przedział czasu studiów wyrażony w konkretnej jednostce czasu. W tym przypadku jest to semestr.
-* **Semestr** - Wyodrębniony okres w roku akademickim //ML: Jednostka czasu, w ktorej rozliczani sa studenci//
-* **Tryb normalny** - Informacja czy student zdobywa zaliczenie w okreslonym czasie i bez komplikacji. przeciwienstwo trybu warunkowego// Grzesiek: Tutaj nie jestem pewien, ale chyba warto dodać info, że student przechodzi tym samym na następny semestr. Podobnie chyba jest w trybie warunkowym. Student przechodzi na następny semestr warunkowo.Roman: mozna miec zaliczenie z przedmiotu i nie przechodzic na nastepny semestr. ja bym to zostawil ale do przedyskutowania//|
+* **Semestr** - Wyodrębniony okres w roku akademickim równy połowie tego roku.
+* **Tryb normalny** - tryb, w którym student zdobywa zaliczenia ze wszystkich przedmiotów w wyznaczonym czasie (przed lub w trakcie trwania sesji egzaminacyjnej) i tym samym po zamknięciu bieżącego semestru przechodzi automatycznie na kolejny semestr.
 * **Tryb warunkowy** - warunkowe zezwolenie na kontynuowanie studiów - w przypadku niezaliczenia co najwyżej dwóch przedmiotów dziekan może udzielić warunkowego zezwolenia na kontynuowanie studiów. Istnieje warunek krótkoterminowy – obejmujący okres krótszy, niż semestr i warunek długoterminowy oznaczający powtarzanie przedmiotu. Nie wykonanie warunku w wyznaczonym terminie, powoduje obowiązek powtarzania semestru lub skreślenie z listy studentów. Decyzję o powtarzaniu przez studenta niezaliczonego przedmiotu podejmuje dziekan na wniosek studenta.
-* **Urlop dziekański** - przerwa w toku studiów trwająca semestr lub rok akademicki. Urlop (najczęściej z przyczyn ważnych np. urodzenie dziecka, ślub, choroba) udzielany jest na wniosek studenta. Student na urlopie dziekańskim zachowuje wszystkie przywileje prawne związane z posiadaniem legitymacji studenckiej (np. zniżki na bilety komunikacji miejskiej).
-* **Zajęcia** - 
-* **Ocena cząstkowa** - 
-* **Obecność** - Uczestnictwo w zajeciach wyrazone jako obecnosc obowiazkowa jak i nieobowiazkowa
-* **Egzamin** -
-* **Zaliczenie końcowe** - 
-* **Przedmiot** - Wyklad z zakresu okreslonego tematu np "Matematyki" //ML: Zależny od kierunku i specjalizacji. to chyba bardzo abstrakcyjne pojęcie // //UG: a nie lepiej: określona ilość zajec w sem/roku, dla których istnieje  jedna ocena koncowa//
-* **Ocena końcowa** - Sposób okreslenia zdobytej wiedzy przez Studenta z okreslonego przedmiotu w skali od 2 do 6
-* **Wydruk** - Odbitka uzyskana metodami druku np drukarka ploterem itp
-* **Raport** - Sprawozdanie z określonych prac lub czynności //ML:Dokument zawierający dane dotyczące studentów, przedmiotów etc.//
-
-
-
-
-
-
+* **Urlop dziekański** - przerwa w toku studiów trwająca semestr lub rok akademicki. Urlop udzielany jest na wniosek studenta. Student na urlopie dziekańskim zachowuje wszystkie przywileje prawne związane z posiadaniem legitymacji studenckiej.
+* **Zajęcia** - regularne wykłady, ćwiczenia lub laboratoria organizowane przez uczelnię w konkretnym terminie prowadzone dla grupy dziekanatowej w konkretnej sali, w konkretnych godzinach.
+* **Ocena cząstkowa** - pojedyncza ocena uzyskana przez studenta, np. z kolokwium. Ze średniej ocen cząstkowych zazwyczaj wylicza się ocenę końcową za dany przedmiot.
+* **Obecność** - uczestnictwo w zajęciach na uczelni.
+* **Egzamin** - jedna z form sprawdzania wiedzy stosowana na uczelni. Egzamin może mieć formę pisemną lub ustną. W przypadku negatywnej oceny z egzaminu istnieje możliwość podejścia do egzaminu poprawkowego. Jeżeli i ten zakończy się niepomyślnie, pozostaje egzamin komisyjny (przed specjalnie powołaną komisją).
+* **Zaliczenie końcowe** - uzyskanie pozytywnego wyniku z egzaminu (bądź zaliczenia) kontrolującego poziom wiedzy studenta. Zaliczenie poszczególnych przedmiotów odbywa się na koniec semestru, w czasie sesji egzaminacyjnej.
+* **Przedmiot** - jedna z nauk objęta określonym programem nauczania. Inaczej, jest to pojęcie pomocnicze pozwalające zidentyfikować pewną jednostkę nauczania.
+* **Ocena końcowa** - ocena wypadkowa, na którą składają się oceny z zaliczeń wszystkich form zajęć wchodzących w skład przedmiotu i egzaminu, według skali ocen obowiązującej w uczelni.
+* **Wydruk** - odbitka uzyskana na urządzeniu wyjściowym typu drukarka lub ploter, lub też pochodząca z faksu.
+* **Raport** - dokument zawierający zestawienie wyników z określonych prac lub czynności i/lub dane dotyczące studentów, przedmiotów, itp.
 
 ## 2. Problem
 
