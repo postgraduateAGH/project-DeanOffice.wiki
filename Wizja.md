@@ -18,7 +18,7 @@ Celem niniejszego dokumentu jest ogólne nakreślenie i scharakteryzowanie wymag
 * **Grupa dziekanatowa** - zbiór studentów figurujących na wspólnej liście w dziekanacie, uczęszczających na te same zajęcia w tym samym czasie.
 * **Grupa laboratoryjna** - wydzielony z grupy dziekanatowej zbiór studentów, którzy przypisani są do tych samych zajęć laboratoryjnych.
 * **Okres rozliczeniowy** - przedział czasu studiów wyrażony w konkretnej jednostce czasu. W tym przypadku jest to semestr.
-* **Semestr** - Wyodrębniony okres w roku akademickim równy połowie tego roku.
+* **Semestr** - wyodrębniony okres w roku akademickim równy połowie tego roku.
 * **Tryb normalny** - tryb, w którym student zdobywa zaliczenia ze wszystkich przedmiotów w wyznaczonym czasie (przed lub w trakcie trwania sesji egzaminacyjnej) i tym samym po zamknięciu bieżącego semestru przechodzi automatycznie na kolejny semestr.
 * **Tryb warunkowy** - warunkowe zezwolenie na kontynuowanie studiów - w przypadku niezaliczenia co najwyżej dwóch przedmiotów dziekan może udzielić warunkowego zezwolenia na kontynuowanie studiów. Istnieje warunek krótkoterminowy – obejmujący okres krótszy, niż semestr i warunek długoterminowy oznaczający powtarzanie przedmiotu. Nie wykonanie warunku w wyznaczonym terminie, powoduje obowiązek powtarzania semestru lub skreślenie z listy studentów. Decyzję o powtarzaniu przez studenta niezaliczonego przedmiotu podejmuje dziekan na wniosek studenta.
 * **Urlop dziekański** - przerwa w toku studiów trwająca semestr lub rok akademicki. Urlop udzielany jest na wniosek studenta. Student na urlopie dziekańskim zachowuje wszystkie przywileje prawne związane z posiadaniem legitymacji studenckiej.
@@ -106,10 +106,12 @@ TODO
   * Wspierana rozdzielczość: 1280 x 800 lub wyższa
 
 **Przeglądarki internetowe**
+
   Formularze i strony WWW opublikowane przy użyciu aplikacji Dziekanat powinny funkcjonować prawidłowo w każdej przeglądarce obsługującej CSS3 / HTML5. Uwzględnia to też przeglądarki internetowe w systemach operacyjnych Android i iOS.
 Niektóre przeglądarki, np. starsze wersje Internet Explorer, mają problemy z obsługą standardów CSS, w związku z czym wygląd strony WWW może ulec pogorszeniu w IE, treść strony WWW powinna jednak pozostać w pełni czytelna i widoczna.
 
 **Systemy operacyjne**
+
 Testujemy program w najnowszych wersjach systemów operacyjnych Mac OS X i Windows, jak również we wcześniejszych ich wersjach. Na chwilę obecną są to systemy Windows 7, Windows 8 i Windows 10, Mac OS X 10.10.x, 10.11.x i 10.12.x
 
 Dziekanat powinien działać prawidłowo pod każdą wersją Windows począwszy od Vista i każdą wersją Mac OS X od wersji 10.1, lecz nie gwarantujemy bezbłędnego działania, gdyż aplikacja nie była testowana na starszych wersjach systemów.
