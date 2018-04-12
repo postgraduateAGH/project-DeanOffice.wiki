@@ -15,12 +15,12 @@ Celem niniejszego dokumentu jest ogólne nakreślenie i scharakteryzowanie wymag
 * **Student** - osoba, uczęszczająca na uczelnię. Może on przy pomocy systemu weryfikować swoje oceny oraz obecności na zajęciach.
 * **Kierunek** - wyodrębniona część jednego lub kilku obszarów kształcenia, realizowana w uczelni w sposób określony przez program kształcenia.
 * **Rok akademicki** - jednostka miary czasu nauki i zajęć w szkole wyższej. Składa się on z dwóch semestrów, kończących się sesjami egzaminacyjnymi.
-* **Grupa dziekanatowa** - zbiór studentów figurujących na wspólnej liście w dziekanacie, uczęszczających na te same zajęcia w tym samym czasie
-* **Grupa laboratoryjna** - wydzielony z grupy dziekanatowej zbiór studentów, którzy przypisani są do tych samych zajęć laboratoryjnych
-* **Okres rozliczeniowy** - 
+* **Grupa dziekanatowa** - zbiór studentów figurujących na wspólnej liście w dziekanacie, uczęszczających na te same zajęcia w tym samym czasie.
+* **Grupa laboratoryjna** - wydzielony z grupy dziekanatowej zbiór studentów, którzy przypisani są do tych samych zajęć laboratoryjnych.
+* **Okres rozliczeniowy** - przedział czasu studiów wyrażony w konkretnej jednostce czasu. W tym przypadku jest to semestr.
 * **Semestr** - Wyodrębniony okres w roku akademickim //ML: Jednostka czasu, w ktorej rozliczani sa studenci//
 * **Tryb normalny** - Informacja czy student zdobywa zaliczenie w okreslonym czasie i bez komplikacji. przeciwienstwo trybu warunkowego// Grzesiek: Tutaj nie jestem pewien, ale chyba warto dodać info, że student przechodzi tym samym na następny semestr. Podobnie chyba jest w trybie warunkowym. Student przechodzi na następny semestr warunkowo.Roman: mozna miec zaliczenie z przedmiotu i nie przechodzic na nastepny semestr. ja bym to zostawil ale do przedyskutowania//|
-* **Tryb warunkowy** - Informacja że student zdobywa wiedze np powtornie w wyniku nie uzyskania oceny pozytywnej podczas wczesniejszego semestru
+* **Tryb warunkowy** - warunkowe zezwolenie na kontynuowanie studiów - w przypadku niezaliczenia co najwyżej dwóch przedmiotów dziekan może udzielić warunkowego zezwolenia na kontynuowanie studiów. Istnieje warunek krótkoterminowy – obejmujący okres krótszy, niż semestr i warunek długoterminowy oznaczający powtarzanie przedmiotu. Nie wykonanie warunku w wyznaczonym terminie, powoduje obowiązek powtarzania semestru lub skreślenie z listy studentów. Decyzję o powtarzaniu przez studenta niezaliczonego przedmiotu podejmuje dziekan na wniosek studenta.
 * **Urlop dziekański** - przerwa w toku studiów trwająca semestr lub rok akademicki. Urlop (najczęściej z przyczyn ważnych np. urodzenie dziecka, ślub, choroba) udzielany jest na wniosek studenta. Student na urlopie dziekańskim zachowuje wszystkie przywileje prawne związane z posiadaniem legitymacji studenckiej (np. zniżki na bilety komunikacji miejskiej).
 * **Zajęcia** - 
 * **Ocena cząstkowa** - 
