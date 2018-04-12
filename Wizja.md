@@ -111,6 +111,7 @@ Aktualnie nie zidentyfikowano dodatkowych wymagań innych niż wymienione w pkt.
   * WCAG 2.0
 
 **Standardy jakości oprogramowania przeznaczonego do sieci WWW**
+
   Walidacja według zaleceń konsorcjum W3C przy pomocy ogólnodostępnych walidatorów w ramach programu W3C Validator Suite:
   * Markup Validator (https://validator.w3.org/)
   * CSS Validator (https://jigsaw.w3.org/css-validator/)
