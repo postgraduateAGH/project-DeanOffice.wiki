@@ -92,14 +92,35 @@ System jest kompatybilny z najbardziej popularnymi przeglądarkami internetowymi
 Aktualnie nie zidentyfikowano dodatkowych wymagań innych niż wymienione w pkt. 5 i 6.
 
 ### 7.1. Stosowane standardy
-TODO
+**Nasza aplikacja spełnia następujące normy, regulacje i standardy:**
+
+**Polskie regulacje prawne**
+  * Rozporządzenie Prezesa Rady Ministrów z 25.02.1999 w sprawie podstawowych wymagań bezpieczeństwa systemów i sieci teleinformatycznych
+  * Rozporządzenie ministra spraw wewnętrznych i administracji z dnia 29 kwietnia 2004 r. w sprawie dokumentacji przetwarzania danych osobowych oraz warunków technicznych i organizacyjnych, jakim powinny odpowiadać urządzenia i systemy informatyczne służące do przetwarzania danych osobowych (Dz. U. z 2004 r. Nr 100, poz. 1024)
+  * Ustawa z dnia 5 sierpnia 2010 r. o ochronie informacji niejawnych
+  * Ustawa z dnia 29 sierpnia 1997 r. o ochronie danych osobowych (znowelizowana: Dz.U. z 2010r. nr 229, poz. 1497)
+
+**Normy bezpieczeństwa aplikacji internetowych**
+  * Standard BS 7000-1:2008, Design management systems. Guide to managing innovation, wyd. BSI, Wielka Brytania 2008
+  * Norma ISO 15408, Common Criteria
+  * Polska Norma PN-ISO/IEC 11799:2007
+  * Polska Norma PN-ISO/IEC 27001:2007
+  * Polska Norma PN-ISO/IEC 27001:2014
+
+**Standardy dostępności zawartości serwisów**
+  * WCAG 2.0
+
+**Standardy jakości oprogramowania przeznaczonego do sieci WWW**
+  Walidacja według zaleceń konsorcjum W3C przy pomocy ogólnodostępnych walidatorów w ramach programu W3C Validator Suite:
+  * Markup Validator (https://validator.w3.org/)
+  * CSS Validator (https://jigsaw.w3.org/css-validator/)
+  * Link Checker (https://validator.w3.org/checklink)
 
 ### 7.2. Wymagania systemowe i technologiczne
 
   * **Zalecane** – oznacza najlepszy wybór dla poprawnego funkcjonowania aplikacji Dziekanat.
   * **Wspierane** – oznacza, że testujemy taką konfigurację i staramy się rozwiązać zgłoszone problemy.
   * **Niewspierane** – dana konfiguracja nie była testowana i nie będziemy mogli pomóc w niedogodnościach.
-
 
 **Rozdzielczość ekranu**
   * Zalecana rozdzielczość: 1440 x 900 lub wyższa
