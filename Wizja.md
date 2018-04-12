@@ -11,13 +11,12 @@ Celem niniejszego dokumentu jest ogólne nakreślenie i scharakteryzowanie wymag
 **Pojęcie** -  Definicja
 * **System wspomagania dziekanatu** - serwis internetowy pozwalający w łatwy i szybki sposób uzyskać aktualne informacje na temat przynależności studentów do określonych grup dziekanatowych i laboratoryjnych,  o prowadzących je wykładowcach, uzyskanych ocenach i obecnościach
 * **Pracownik administracyjny** - osoba, która odpowiada za zarządzanie i koordynowanie codziennej pracy dziekanatu. Do jej zadań należy m.in. wprowadzanie do systemu danych o prowadzących i studentach
-* **Prowadzący** - wykładowca, który otrzymał zlecenie dydaktyczne prowadzenia konkretnego typu i w pewnym wymiarze godzin zajęć dydaktycznych. Rejestruje on w systemie fakt przeprowadzenia zajęć i obecności studentów na tych zajęciach. Uzupełnia również oceny poszczególnych studentów.
-* **Student** - Osoba kształcąca się na uczelni. Posiada dostęp do systemu. Posiada uprawnienia do odczytywania swoich ocen i informacji na temat obecności na zajęciach
-// Grzesiek: Prowadzący oraz inni użytkownicy (pytanie o jakich użytkowników chodzi, przypuszczam, że o pracownikow administracyjnych) ma możliwość wysyłania mailingów od prowadzących bądź użytkowników do wybranych grup studentów//
-* **Kierunek** - 
-* **Rok akademicki** - Okres czasu nauki na uczelni wyższej //ML: Składa się z dwóch semestrów//
-* **Grupa dziekanatowa** - 
-* **Grupa laboratoryjna** - 
+* **Prowadzący** - wykładowca, który otrzymał zlecenie dydaktyczne prowadzenia konkretnego typu i w pewnym wymiarze godzin zajęć dydaktycznych. Rejestruje on w systemie fakt przeprowadzenia zajęć i obecności studentów na tych zajęciach. Uzupełnia oceny poszczególnych studentów. Ma również możliwość wysyłania mailingów do wybranych grup studentów
+* **Student** - osoba, uczęszczająca na uczelnię. Może on przy pomocy systemu weryfikować swoje oceny oraz obecności na zajęciach.
+* **Kierunek** - wyodrębniona część jednego lub kilku obszarów kształcenia, realizowana w uczelni w sposób określony przez program kształcenia.
+* **Rok akademicki** - jednostka miary czasu nauki i zajęć w szkole wyższej. Składa się on z dwóch semestrów, kończących się sesjami egzaminacyjnymi.
+* **Grupa dziekanatowa** - zbiór studentów figurujących na wspólnej liście w dziekanacie, uczęszczających na te same zajęcia w tym samym czasie
+* **Grupa laboratoryjna** - wydzielony z grupy dziekanatowej zbiór studentów, którzy przypisani są do tych samych zajęć laboratoryjnych
 * **Okres rozliczeniowy** - 
 * **Semestr** - Wyodrębniony okres w roku akademickim //ML: Jednostka czasu, w ktorej rozliczani sa studenci//
 * **Tryb normalny** - Informacja czy student zdobywa zaliczenie w okreslonym czasie i bez komplikacji. przeciwienstwo trybu warunkowego// Grzesiek: Tutaj nie jestem pewien, ale chyba warto dodać info, że student przechodzi tym samym na następny semestr. Podobnie chyba jest w trybie warunkowym. Student przechodzi na następny semestr warunkowo.Roman: mozna miec zaliczenie z przedmiotu i nie przechodzic na nastepny semestr. ja bym to zostawil ale do przedyskutowania//|
