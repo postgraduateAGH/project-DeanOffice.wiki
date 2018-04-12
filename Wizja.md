@@ -52,13 +52,13 @@ Przewidziano trzy typy użytkowników:
 - **Pracownik administracyjny** (administrator), posiadający uprawnienia wprowadzania, modyfikacji danych, generowania raportów
 - **Prowadzący** (lecturer), z uprawnieniami wprowadzania danych m.in. ocen cząstkowych, końcowych oraz odnotowywania obecności
 - **Student** (student), uprawniony do odczytu danych (w tym wypadku swoich ocen oraz obecności na zajęciach)
-System dziekanatowy będzię w przyszłości połączony z zewnętrznym systemem do obsługi poczty elektronicznej. Funkcjonalność ta otrzymała niski priorytet i będzie wdrażana w 
+System dziekanatowy będzie w przyszłości połączony z zewnętrznym systemem do obsługi poczty elektronicznej. Funkcjonalność ta otrzymała niski priorytet i będzie wdrażana w późniejszym etapie.
 
 ## 4. Opis produktu
 System wspomagania dziekanatu obsługiwany jest przez pracowników administracyjnych którzy wprowadzają dane prowadzących, studentów z podziałem na kierunki, lata, grupy dziekanatowe i laboratoryjne. Okresem rozliczeniowym jest semestr. Po zamknięciu semestru student przechodzi na kolejny semestr w trybie normalnym lub warunkowym, może otrzymać urlop bądź powtarzać rok. Prowadzący rejestruje w systemie fakt przeprowadzenia zajęć i wpisuje oceny cząstkowe dla studentów. Rejestruje również obecność. Prowadzący ma obowiązek przeprowadzić egzaminy czy też zaliczenia końcowe zgodnie z parametrami przedmiotu. Wystawia również ocenę końcową biorąc pod uwagę wszystkie semestry na których był prowadzony dany przedmiot. Student może za pomocą systemu poznawać własne oceny, sprawdzać swoje obecności itp. Istnieje też możliwość wysyłania mailingów od prowadzących bądź użytkowników do wybranych grup studentów. System umożliwia wydruki odpowiednich raportów.
 
 ### 4.1. Ogólne spojrzenie na produkt
-System dziekanatowy jest aplikacją webową, składającą się z trzech modułów, odpowiadających trzem rodzajom użytkowników (pracownik administracyjny, prowadzący, student). Każdy z użytkowników może wykonywać innego rodzju operacje. Więcej informacji nt. funkcjonalności i wymagań opisano w punkcie 5. i 6. Poniższego dokumentu.
+System dziekanatowy jest aplikacją webową, składającą się z trzech modułów, odpowiadających trzem rodzajom użytkowników (pracownik administracyjny, prowadzący, student). Każdy z użytkowników może wykonywać innego rodzaju operacje. Więcej informacji nt. funkcjonalności i wymagań opisano w punkcie 5. i 6. poniższego dokumentu.
 
 ### 4.2. Założenia i zależności
 System ma zastąpić aktualnie obowiązujące rozwiązanie, przez co znacząco zmniejszy się ilość pracy manualnej.
@@ -74,13 +74,13 @@ Funkcjonalności  przypisywane pracownikowi administracyjnemu:
 * możliwość generowania raportów
 
 Funkcjonalności przypisywane prowadzącemu:
-* możliwosć wprowadzenia ocen dla poszczególnych studentów
+* możliwość wprowadzenia ocen dla poszczególnych studentów
 * możliwość wprowadzenia obecności na zajęciach
 
 Funkcjonalności przypisywane studentowi:
 - możliwość sprawdzenia ocen oraz obecności z poszczególnych przedmiotów
 
-Możliwość wysyłania wiadomości email to funkcjonalność przewidziana dla wszystkich profili użytkownika, jednak ze względu na niski priorytet zostanie wprowadzona po spełnieniu powyższych wymagań.
+Możliwość wysyłania wiadomości e-mail to funkcjonalność przewidziana dla wszystkich profili użytkownika, jednak ze względu na niski priorytet zostanie wprowadzona po spełnieniu powyższych wymagań.
 
 ## 6. Wymagania jakościowe
 System jest w stanie obsłużyć dużą ilość użytkowników w tym samym czasie. (należy dopytać klienta o liczby)
@@ -95,22 +95,40 @@ Aktualnie nie zidentyfikowano dodatkowych wymagań innych niż wymienione w pkt.
 TODO
 
 ### 7.2. Wymagania systemowe i technologiczne
-TODO
+
+  * **Zalecane** – oznacza najlepszy wybór dla poprawnego funkcjonowania aplikacji Dziekanat.
+  * **Wspierane** – oznacza, że testujemy taką konfigurację i staramy się rozwiązać zgłoszone problemy.
+  * **Niewspierane** – dana konfiguracja nie była testowana i nie będziemy mogli pomóc w niedogodnościach.
+
+
+**Rozdzielczość ekranu**
+  * Zalecana rozdzielczość: 1440 x 900 lub wyższa
+  * Wspierana rozdzielczość: 1280 x 800 lub wyższa
+
+**Przeglądarki internetowe**
+  Formularze i strony WWW opublikowane przy użyciu aplikacji Dziekanat powinny funkcjonować prawidłowo w każdej przeglądarce obsługującej CSS3 / HTML5. Uwzględnia to też przeglądarki internetowe w systemach operacyjnych Android i iOS.
+Niektóre przeglądarki, np. starsze wersje Internet Explorer, mają problemy z obsługą standardów CSS, w związku z czym wygląd strony WWW może ulec pogorszeniu w IE, treść strony WWW powinna jednak pozostać w pełni czytelna i widoczna.
+
+**Systemy operacyjne**
+Testujemy program w najnowszych wersjach systemów operacyjnych Mac OS X i Windows, jak również we wcześniejszych ich wersjach. Na chwilę obecną są to systemy Windows 7, Windows 8 i Windows 10, Mac OS X 10.10.x, 10.11.x i 10.12.x
+
+Dziekanat powinien działać prawidłowo pod każdą wersją Windows począwszy od Vista i każdą wersją Mac OS X od wersji 10.1, lecz nie gwarantujemy bezbłędnego działania, gdyż aplikacja nie była testowana na starszych wersjach systemów.
+
+Nie wspieramy żadnej z wersji systemu operacyjnego Linux. Aplikacja Dziekanat działa prawidłowo w niektórych wersjach systemu Linux, ale podkreślamy, że aplikacja nie była testowana w tym środowisku, w związku z czym nie będziemy w stanie zaoferować pomocy w razie zaistnienia niedogodności.
 
 ## 8. Wymagania stawiane dokumentacji
 Dokumentacja ma opisywać zagadnienia w sposób zrozumiały dla odbiorcy. Dokumentacja może być modyfikowana w razie potrzeby w celu odzwierciedlenia aktualnego stanu projektu oraz wymagań Klienta.
 
 ### 8.1. Podręcznik użytkownika
-Przykład (do poprawienia)
-  * Prosta instrukcja użytkowania dla pracowników dziekanatu (dodawanie użytkowników, nadawanie uprawnien)
-  * Prosty interfejs  nie wymagający podręcznika dla pozostałych użytkowników
+  * Prosta instrukcja użytkowania dla pracowników dziekanatu (dodawanie użytkowników, nadawanie uprawnień)
+  * Prosty interfejs nie wymagający podręcznika dla pozostałych użytkowników
 
 ### 8.2. Podręcznik instalacji i konfiguracji
 Zespół dostarczający oprogramowanie jest odpowiedzialny za instalację systemu u Klienta. W zależności od oczekiwań Klienta system może być utrzymywany przez dostawcę oprogramowania lub przez administratorów systemów uczelnianych (należy skonsultować z Klientem).
 W przypadku wybrania drugiej opcji, odpowiedni podręcznik zostanie zaprezentowany przed ostateczną instalacją systemu.
 
 ### 8.3. Dokumentacja techniczna
-Przykładowa dokumentacja tworzona podczas poszczególnych faz projektu:
+Dokumentacja tworzona podczas poszczególnych faz projektu:
   * Specyfikacja software'owa
   * Szczegółowa koncepcja software'owa
   * Testy jednostkowe
