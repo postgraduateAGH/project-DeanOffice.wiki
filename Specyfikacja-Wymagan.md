@@ -10,12 +10,12 @@
 ### Wymagania funkcjonalne:
 
 * Użytkownik **Student** powinien być w stanie: 
-** Sprawdzić wykaz swoich zaliczonych semestrów z informacją o przyznanym trybie zaliczenia
-** Sprawdzić wykaz ocen cząstkowych i końcowych (semestralnych) z każdego przedmiotu
-** Sprawdzić wykaz obecności z danego przedmiotu.
-** Wygenerować podsumowanie całkowite ocen końcowych (semestralnych) z danego semestru.
-** Wysłać i odebrać wiadomość do pozostałych użytkowników systemu.
-** Złożyć online wniosek o urlop dziekański, stypendium, lub warunkowe zaliczenie semestru (wniosek i tak będzie wymagał wizyty w dziekanacie żeby złożyć fizyczny podpis).
+1. Sprawdzić wykaz swoich zaliczonych semestrów z informacją o przyznanym trybie zaliczenia
+2. Sprawdzić wykaz ocen cząstkowych i końcowych (semestralnych) z każdego przedmiotu
+3. Sprawdzić wykaz obecności z danego przedmiotu.
+4. Wygenerować podsumowanie całkowite ocen końcowych (semestralnych) z danego semestru.
+5. Wysłać i odebrać wiadomość do pozostałych użytkowników systemu.
+6. Złożyć online wniosek o urlop dziekański, stypendium, lub warunkowe zaliczenie semestru (wniosek i tak będzie wymagał wizyty w dziekanacie żeby złożyć fizyczny podpis).
 
 * Użytkownik **Prowadzący** powinien być w stanie:
 **
