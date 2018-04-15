@@ -1,11 +1,16 @@
 # Specyfikacja Wymagan
 
 ## Wstęp
+_Nasz Dziekanat_ to wysokiej klasy system informatyczny stworzony aby ułatwić pracownikom dziekanatu wykonywanie zadań administracyjnych. I o ile są oni najważniejszymi użytkownikami tego systemu, to nie można zapominać o wygodzie pozostałych użytkowników: studentów i prowadzących zajęcia. _Nasz Dziekanat_ charakteryzuje się wysokim czasem dostępności
 
 ### Wymagania uzytkownika:
 
 * System ma na celu wspomaganie pracowników administracyjnych dziakanatu w ich procesach podejmowania decyzji - ważne decyzje (np. zgoda na warunkowe zaliczenie semestru) mają w dalszym ciągu być podejmowane przez pracowników dziekanatu.
 * O ile najbardziej cenimy funkcjonalność i nie zależy nam na "fajerwerkach" graficznych, chcemy żeby portal wyglądał schludnie.
+* Każdy użytkownik systemu powinien zawierać konkretny zestaw danych osobowych właściciela konta. Do danych wgląd mają tylko pracownicy administracyjni. Dostęp ten jest niezbędny dla pracy uniwersytetu. Studenci i pracownicy wyrazili już zgody na przetwarzanie danych osobowych przy rozpoczęciu studiów lub pracy, więc nowe zgody nie są wymagane. Wymagany zestaw danych:<br><br>
+**Student**: Imię, Nazwisko, Numer Albumu, Adres Korespondencyjny, Numer Telefonu, Adres Email, Rok i Kierunek Studiów<br>
+**Prowadzący**: Imię, Nazwisko, Adres Korespondencyjny, Numer Telefonu, Adres Email, Katedra, Tytuł Naukowy<br>
+**Pracownik Administracyjny**: Imię, Nazwisko, Adres Korespondencyjny, Numer Telefonu, Adres Email
 
 ### Wymagania funkcjonalne:
 
@@ -16,19 +21,29 @@
 4. Wygenerować podsumowanie całkowite ocen końcowych (semestralnych) z danego semestru.
 5. Wysłać i odebrać wiadomość do pozostałych użytkowników systemu.
 6. Złożyć online wniosek o urlop dziekański, stypendium, lub warunkowe zaliczenie semestru (wniosek i tak będzie wymagał wizyty w dziekanacie żeby złożyć fizyczny podpis).
+7. Anonimowo (lub imiennie, wybór użytkownika) wypełnić ankietę jakości dla każdych zajęć na które uczęszczał.
 
 * Użytkownik **Prowadzący** powinien być w stanie:
-**
+1. Wpisać oceny cząstkowe i końcowe studentom ze swoich przedmiotów.
+2. Zaznaczać obecność studentów na swoich zajęciach.
+3. Zarejestrować przeprowadzenie zajęć: temat, kierunek, data, obecność.
+4. Przeczytać ankiety jakości wypełnione przez studentów.
 
-* wydruk raportow: rankingi ocen, % zaliczen / oblan, 
-* funkcje dla prowadzacego: student ma 
+* Użytkownik **Pracownik Administracyjny** powinien być w stanie:
+1. Tworzyć konta nowym użytkownikom o profilu Prowadzący lub Student.
+2. Wprowadzać lub modyfikować dane użytkowników o istniejących kontach.
+3. Generować raporty: rankingi ocen w danym semestrze, procent zaliczeń pozytywnych każdego przedmiotu w danym semestrze, procent frekwencji dla każdego prowadzącego.
 
 ### Wymagania niefunkcjonalne:
-- 10 simultaneous write // 50 - 60 read only
-- najwieksza dostepnosc w okolicach konca semestru, maintenance dozwolony w niektore weekendy (trzeba brac pod uwage studia zaoczne)
+1. System powinien być w stanie obsłużyć 10 jednoczesnych operacji zapisania danych i maksymalnie 60 operacji odczytywania danych.
+2. Konserwacja systemu jest dozwolona w wybrane weekendy (w zależności od terminów zjazdów studentów zaocznych, ale nie powinna zająć więcej niż 24h.
+3. Największa dostępność systemu jest wymagana w okolicach konca semestru. W takim okresie prace konserwacyjne nie są dozwolone.
 
 ## Słownik
 
 ## Aktor
+(Aktor? Aktorów mamy w diagramie, ale może trzeba opisać jakoś sensowniej?)
 ### Diagram przypadków użycia
+(in progress)
 ### Przypadki użycia
+(tutaj będzie tabelka z pdfami z vpp)
