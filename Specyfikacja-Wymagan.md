@@ -1,7 +1,7 @@
 # Specyfikacja Wymagan
 
 ## Wstęp
-_Nasz Dziekanat_ to wysokiej klasy system informatyczny stworzony aby ułatwić pracownikom dziekanatu wykonywanie zadań administracyjnych. I o ile są oni najważniejszymi użytkownikami tego systemu, to nie można zapominać o wygodzie pozostałych użytkowników: studentów i prowadzących zajęcia. _Nasz Dziekanat_ charakteryzuje się wysokim czasem dostępności
+_Nasz Dziekanat_ to wysokiej klasy system informatyczny stworzony aby ułatwić pracownikom dziekanatu wykonywanie zadań administracyjnych. I o ile są oni najważniejszymi użytkownikami tego systemu, to nie można zapominać o wygodzie pozostałych użytkowników: studentów i prowadzących zajęcia.
 
 ### Wymagania uzytkownika:
 
