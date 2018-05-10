@@ -6,9 +6,10 @@ Celem niniejszego dokumentu jest wyznaczenie ról poszczególnych uczestników p
 
  | Pojęcie | Definicja |
  |---------|-----------|
+ | SDP | Software Development Plan - dokument opisujący najważniejsze czynności i procedury w poszczególnych fazach budowy aplikacji. Uwzględnia on też strukturę i podział prac w zespole, który pracuje nad systemem |
  | PoC | Product of Concept - wstępny szablon aplikacji/proponowanego rozwiązania |
  | Przypadek użycia | Przedstawia interakcję pomiędzy aktorem (użytkownikiem systemu), który inicjuje zdarzenie oraz samym systemem jako sekwencję prostych kroków |
- | Testy akceptacyjne | Testy, których celem nie jest wykrycie błędów, a jedynie uzyskanie formalnego potwierdzenia wykonania oprogramowania odpowiedniej jakości |
+ | Testy akceptacyjne (UAT)| Testy, których celem nie jest wykrycie błędów, a jedynie uzyskanie formalnego potwierdzenia wykonania oprogramowania odpowiedniej jakości |
 
 ## 2. Organizacja projektu
 
@@ -25,14 +26,24 @@ Celem niniejszego dokumentu jest wyznaczenie ról poszczególnych uczestników p
 
  | Faza | Iteracja | Data | Główne cele | Produkty |
  |------|----------|------|-------------|----------|
- | Rozpoczęcia (_Inception phase_) | 1 | do 07.04.2018. | Plan projektu, opis projektu, podział ról, wstępna analiza ryzyka, analiza wymagań | Dokumenty: “Wizja”, “Rejestr ryzyka”, “SDP”, "Specyfikacja wymagań"  |
- | Opracowywania (_Elaboration phase_) | 1 | do 20.04.2018. | Budowa podstawowej architektury systemu, stworzenie i rozwój modelu przypadków użycia, stworzenie planu prac | Wstępny PoC projektu., Model przypadków użycia, Harmonogram prac |
- | Konstrukcji (_Construction phase_) | 1 | do 12.05.2018. | Implementacja, stworzenie pierwszej wersji oprogramowania do wglądu klienta | Prototyp systemu "Dziekanat" |
-| Przekazania systemu (_Transition phase_) | 1 | do 12.05.2018. | Przekazanie systemu klientowi, trening, testy akceptacyjne | Działający system "Dziekanat" wraz z dokumentacją, Szkolenia klienta  |
+ | Rozpoczęcia (_Inception phase_) | 1 | Początek: 11.03.2018. Koniec: 18.03.2018. | Plan projektu, opis projektu, podział ról | Dokumenty: “Wizja”, “SDP” |
+| Tworzenia dokumentacji | 2 | Początek: 18.03.2018. Końce iteracji: 1)28.03.2018. 2)07.04.2018. | Wstępna analiza ryzyka, analiza wymagań, stworzenie dokumentacji | Dokumenty: “Rejestr ryzyka”, "Specyfikacja wymagań" |
+ | Opracowywania (_Elaboration phase_) | 1 | Początek: 07.04.2018. Koniec: 20.04.2018. | Budowa podstawowej architektury systemu, stworzenie i rozwój modelu przypadków użycia, stworzenie planu prac | Wstępny PoC projektu, Model przypadków użycia, Harmonogram prac |
+ | Konstrukcji (_Construction phase_) | 5 | Początek: 20.04.2018. Końce iteracji: 1)24.03.2018. 2)28.04.2018. 3)02.05.2018. 4)09.05.2018. 5)12.05.2018. | Implementacja, stworzenie pierwszej wersji oprogramowania do wglądu klienta, testowanie | Prototyp systemu "Dziekanat", Zestaw testów automatycznych |
+| Przekazania systemu (_Transition phase_) | 1 | Początek: 12.05.2018. Koniec: 12.05.2018. | Przekazanie gotowego produktu klientowi, trening, testy akceptacyjne | Działający system "Dziekanat" wraz z dokumentacją, Szkolenia klienta |
 
-### 3.1. Iteracja
+### 3.1. Cele poszczególnych iteracji
+Poniższa tabela obejmuje fazy składające się z więcej niż jednej iteracji.
 
-### 3.2. Iteracja
+ | Faza | Iteracja | Wynik |
+ |------|----------|-------|
+ | Tworzenia dokumentacji | 1 | Rejestr ryzyka |
+ | Tworzenia dokumentacji | 2 | Specyfikacja wymagań |
+ | Konstrukcji | 1 | Wersja demonstracyjna (DEMO) systemu |
+ | Konstrukcji | 2 | Wersja ALFA systemu |
+ | Konstrukcji | 3 | Wersja BETA systemu |
+ | Konstrukcji | 4 | Wersja 1.0 systemu |
+ | Konstrukcji | 5 | Zestaw testów automatycznych |
 
 ## 4. Plan testów
 Plan testów zakłada zwiększenie jakości dostarczonego oprogramowania oraz zapewnienie niezawodności jego wykonania.
@@ -84,10 +95,17 @@ Celem testów akceptacyjnych jest nabranie zaufania do systemu, jego części lu
 Testy akceptacyjne naszego systemu będą potwierdzeniem oczekiwań klienta z gotowym produktem.
 
 ### 4.5 Harmonogram testów
-Testy Funkcjonalne oraz eksploracyjne będą wykonywane na samym początku oraz w czasie rozwijania oprogramowania, na końcu produkt zostanie oddany do testów akceptacyjnych użytkownika końcowego
+Testy Funkcjonalne oraz eksploracyjne będą wykonywane na samym początku oraz w czasie rozwijania oprogramowania, na końcu produkt zostanie oddany do testów akceptacyjnych (User Acceptance Tests) użytkownika końcowego
 
 ### 4.6 Podział zadań
-
+| Rola | Osoba | Zadania |
+ |------|----------|-------|
+ | Project Manager | Olimp Boćkowski | * kontrola i podział pracy zespołu, * prowadzenie repozytorium projektu, * kontakty zewnętrzne |
+ | Developer | Jan Jankowski | * wybór i testowanie technologii, * tworzenie komponentów, * rozwój aplikacji, * kontrola jakości kodu |
+ | Developer | Marcin Micek | * tworzenie komponentów, * rozwój aplikacji |
+ | Tester | Katarzyna Kalista | * planowanie, przeprowadzanie i raportowanie testów, * wykrywanie błędów krytycznych i niezgodności ze specyfikacją |
+ | Tester | Paweł Krentowski | * planowanie, przeprowadzanie i raportowanie testów, * wykrywanie błędów krytycznych i niezgodności ze specyfikacją |
+ | UX | Paweł Chodkiewicz | * badanie potrzeb i oczekiwań klienta co do produktu, * analizowanie rozwiązań konkurencji, * doprowadzenie do dostarczenia produktu o intuicyjnej, naturalnej obsłudze |
 
 ### 4.7 Przygotowanie zasobów potrzebnych do testowania
 
