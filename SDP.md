@@ -6,7 +6,9 @@ Celem niniejszego dokumentu jest wyznaczenie ról poszczególnych uczestników p
 
  | Pojęcie | Definicja |
  |---------|-----------|
- |PoC |Product of Concept - wstępny szablon aplikacji/proponowanego rozwiązania |
+ | PoC | Product of Concept - wstępny szablon aplikacji/proponowanego rozwiązania |
+ | Przypadek użycia | Przedstawia interakcję pomiędzy aktorem (użytkownikiem systemu), który inicjuje zdarzenie oraz samym systemem jako sekwencję prostych kroków |
+ | Testy akceptacyjne | Testy, których celem nie jest wykrycie błędów, a jedynie uzyskanie formalnego potwierdzenia wykonania oprogramowania odpowiedniej jakości |
 
 ## 2. Organizacja projektu
 
@@ -23,8 +25,10 @@ Celem niniejszego dokumentu jest wyznaczenie ról poszczególnych uczestników p
 
  | Faza | Iteracja | Data | Główne cele | Produkty |
  |------|----------|------|-------------|----------|
- | Przygotowanie| 1 | do 07.04.2018 | Analiza Wymagań | Dokumenty:“Wizja”, “Rejestr ryzyka”,“SDP”  |
- | Przygotowanie| 1 | do 20.04.2018 | Implementacja | Wstępny PoC projektu. |
+ | Rozpoczęcia (_Inception phase_) | 1 | do 07.04.2018. | Plan projektu, opis projektu, podział ról, wstępna analiza ryzyka, analiza wymagań | Dokumenty: “Wizja”, “Rejestr ryzyka”, “SDP”, "Specyfikacja wymagań"  |
+ | Opracowywania (_Elaboration phase_) | 1 | do 20.04.2018. | Budowa podstawowej architektury systemu, stworzenie i rozwój modelu przypadków użycia, stworzenie planu prac | Wstępny PoC projektu., Model przypadków użycia, Harmonogram prac |
+ | Konstrukcji (_Construction phase_) | 1 | do 12.05.2018. | Implementacja, stworzenie pierwszej wersji oprogramowania do wglądu klienta | Prototyp systemu "Dziekanat" |
+| Przekazania systemu (_Transition phase_) | 1 | do 12.05.2018. | Przekazanie systemu klientowi, trening, testy akceptacyjne | Działający system "Dziekanat" wraz z dokumentacją, Szkolenia klienta  |
 
 ### 3.1. Iteracja
 
