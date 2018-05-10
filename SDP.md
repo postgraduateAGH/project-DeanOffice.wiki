@@ -103,8 +103,8 @@ Testy Funkcjonalne oraz eksploracyjne będą wykonywane na samym początku oraz 
  | Project Manager | Olimp Boćkowski | * kontrola i podział pracy zespołu, * prowadzenie repozytorium projektu, * kontakty zewnętrzne |
  | Developer | Jan Jankowski | * wybór i testowanie technologii, * tworzenie komponentów, * rozwój aplikacji, * kontrola jakości kodu |
  | Developer | Marcin Micek | * tworzenie komponentów, * rozwój aplikacji |
- | Tester | Katarzyna Kalista | * planowanie, przeprowadzanie i raportowanie testów, * wykrywanie błędów krytycznych i niezgodności ze specyfikacją |
- | Tester | Paweł Krentowski | * planowanie, przeprowadzanie i raportowanie testów, * wykrywanie błędów krytycznych i niezgodności ze specyfikacją |
+ | Tester | Katarzyna Kalista | * planowanie, przeprowadzanie i raportowanie testów, * wykrywanie błędów krytycznych i niezgodności ze specyfikacją, * tworzenie dokumentacji |
+ | Tester | Paweł Krentowski | * planowanie, przeprowadzanie i raportowanie testów, * wykrywanie błędów krytycznych i niezgodności ze specyfikacją, * tworzenie dokumentacji |
  | UX | Paweł Chodkiewicz | * badanie potrzeb i oczekiwań klienta co do produktu, * analizowanie rozwiązań konkurencji, * doprowadzenie do dostarczenia produktu o intuicyjnej, naturalnej obsłudze |
 
 ### 4.7 Przygotowanie zasobów potrzebnych do testowania
