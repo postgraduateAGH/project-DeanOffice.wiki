@@ -86,10 +86,11 @@ Możliwość wysyłania wiadomości e-mail to funkcjonalność przewidziana dla 
 System jest w stanie obsłużyć dużą ilość użytkowników w tym samym czasie. (należy dopytać klienta o liczby)
 System zapewnia stabilną pracę w czasie sesji użytkownika, bez zakłóceń, bezpodstawnego przerwania połączenia itd.
 System jest przyjazny użytkownikowi, umożliwia intuicyjne nawigowanie po zakładkach
-System jest kompatybilny z najbardziej popularnymi przeglądarkami internetowymi tj. Mozilla Firefox, Internet Explorer, Chrome (należy dopytać klienta o inne przeglądarki)
+System jest kompatybilny z najbardziej popularnymi przeglądarkami internetowymi tj. Mozilla Firefox, Internet Explorer, Chrome
 
 ## 7. Inne wymagania
-Aktualnie nie zidentyfikowano dodatkowych wymagań innych niż wymienione w pkt. 5 i 6.
+System zapewnia bezpieczeństwo danych poufnych (ochrona danych osobowych)
+System chroni przechowywane dane przed ich utratą, zniszczeniem z powodu awarii i katastrof, zabezpiecza przed błędami człowieka, wandalizmem.
 
 ### 7.1. Stosowane standardy
 **Nasza aplikacja spełnia następujące normy, regulacje i standardy:**
