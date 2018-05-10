@@ -110,3 +110,6 @@ Testy Funkcjonalne oraz eksploracyjne będą wykonywane na samym początku oraz 
 ### 4.7 Przygotowanie zasobów potrzebnych do testowania
 
 ## 5. Plan akceptacji produktu
+(dokończyć)
+Kryteria akceptacji produktu określają co dokładnie musi zostać wytworzone, żeby projekt można było uznać za zamknięty. Są to warunki, których spełnienie jest niezbędne, aby produkt został zaakceptowany, a projekt zakończony.
+Kryteria akceptacji wraz z opisem zakresu produktu stanowią ważny element deklaracji zakresu projektu, ponieważ ich brak czy nieprecyzyjność może mieć wpływ na przeciąganie się projektu w czasie.
