@@ -2,7 +2,7 @@
 Welcome to the Dziekanat wiki!
 Zespół w składzie:
 * Katarzyna Kalista (katarzynakalista@wp.pl)
-* Olimp Bockowski (bockowsk@student.agh.edu.pl)
+* Olimp Boćkowski (bockowsk@student.agh.edu.pl)
 * Jan Jankowski (jan.jankowski91@gmail.com)
 * Marcin Micek (marcin.micek@gmail.com)
 * Paweł Krentowski (pawelkrentowski@gmail.com)
