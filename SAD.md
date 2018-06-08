@@ -30,5 +30,9 @@ Logiczny widok systemu sklada się z trzech komponentów:
 
 ## 5. Model wdrożenia
 Opsiuje różne fizyczne komponenty potrzebne do skonfigurowania platformy. Dodatkowo jest odpisana realizacja zadań przez poszczegolne komponenty.
- 
+
+Z racji, że aplikacja będzie obsługiwać kluczowe aktywności (t.j. wystawianie ocen, obecności itd.), system musi być wysoko dostępny (**HA** - High Available) i będzie mial dodatkowe infrastruktualne wymagania. 
+Podstawą jest **macierz** NAS/SAN z dwoma kontrolerami + odpowiednia polityka **kopii zapasowych** oraz **synchronicznej replikacji**. **RPO** (Recovery Time Objective) wynosi 0, czyli nie mozemy pozwolic sobie na żadną utratę danych. **RTO** (Recovery Time Objective) może być wyższy, kosztem nienegocjowalnego RPO.
+Serwer Apache Tomcat będzie udostępniał punkt dostępu do danych, ktore będą pobierane z serwera bazodanego **PostgreSQL**. Zarowno **Apache Tomcat** jak i **PostgrSQL** bedą znajdować się na wysokodostępnych maszynach wirtualnych kontrolowanych przez dedykowana platformę wirtualizacyjną. Opcjonalnie, aplikacja oraz baza danych może być uruchamiana jako tzw. **pod** w postaci dwóch **container**'ów kontrolowanych przez klaster orkiestracyjny. 
+
 ![infra](https://github.com/MWO-team2/Dziekanat/blob/documentation/docs/dziekanat.svg)
