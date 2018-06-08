@@ -55,5 +55,5 @@ Pod poniższym linkiem zamieszczono dokumentację uwzględniającą:
   * Wydrukuj oceny studenta (aktor: Pracownik Administracyjny)
   * Wpisz studentowi ocenę z przedmiotu (aktor: Prowadzący)
   * Sprawdź swoją ocenę (aktor: Student)
-##
+
 [requirements](https://drive.google.com/file/d/1TI8ncyq524aGSnp_IHWg2kSgTUYQRUmg/view?usp=sharing)
