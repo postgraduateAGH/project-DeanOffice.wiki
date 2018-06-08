@@ -47,7 +47,7 @@ _Nasz Dziekanat_ to wysokiej klasy system informatyczny stworzony aby ułatwić 
 ![aktorzy](https://lh6.googleusercontent.com/40YphdtotkEjWGYDnBwVWJxhf3S9nMZ0DmHF2gFLv75rGAWsrRSrQ_q5hL7URGJ_Z49P9PocsDYMAQ9vp_X3=w1366-h662-rw)
 ### Przypadki użycia
 
-[use cases](https://drive.google.com/file/d/1w7Ee7Qyl7E4Myw30sWgfKCsJhpbxUD3l/view?usp=sharing)
+[Przypadki użycia - link](https://drive.google.com/file/d/1w7Ee7Qyl7E4Myw30sWgfKCsJhpbxUD3l/view?usp=sharing)
 
 ### Mockupy
 Pod poniższym linkiem zamieszczono dokumentację uwzględniającą:
@@ -60,4 +60,4 @@ Pod poniższym linkiem zamieszczono dokumentację uwzględniającą:
 
 Dokumentacja została utworzona przy pomocy programu Visual Paradigm.
 
-[requirements](https://drive.google.com/file/d/1TI8ncyq524aGSnp_IHWg2kSgTUYQRUmg/view?usp=sharing)
+[Makiety i przypadki testowe - link](https://drive.google.com/file/d/1TI8ncyq524aGSnp_IHWg2kSgTUYQRUmg/view?usp=sharing)
