@@ -29,7 +29,7 @@ Celem niniejszego dokumentu jest wyznaczenie ról poszczególnych uczestników p
  | Rozpoczęcia (_Inception phase_) | 1 | Początek: 11.03.2018. Koniec: 18.03.2018. | Plan projektu, opis projektu, podział ról | Dokumenty: “Wizja”, “SDP” |
 | Tworzenia dokumentacji | 2 | Początek: 18.03.2018. Końce iteracji: 1)28.03.2018. 2)07.04.2018. | Wstępna analiza ryzyka, analiza wymagań, stworzenie dokumentacji | Dokumenty: “Rejestr ryzyka”, "Specyfikacja wymagań" |
  | Opracowywania (_Elaboration phase_) | 1 | Początek: 07.04.2018. Koniec: 20.04.2018. | Budowa podstawowej architektury systemu, stworzenie i rozwój modelu przypadków użycia, stworzenie planu prac | Wstępny PoC projektu, Model przypadków użycia, Harmonogram prac |
- | Konstrukcji (_Construction phase_) | 5 | Początek: 20.04.2018. Końce iteracji: 1)24.03.2018. 2)28.04.2018. 3)12.05.2018. 4)27.05.2018. 5)10.06.2018. | Implementacja, stworzenie pierwszej wersji oprogramowania do wglądu klienta, testowanie | Prototyp systemu "Dziekanat", Zestaw testów automatycznych |
+ | Konstrukcji (_Construction phase_) | 5 | Początek: 20.04.2018. Końce iteracji: 1)24.04.2018. 2)05.05.2018. 3)16.05.2018. 4)31.05.2018. 5)10.06.2018. | Implementacja, stworzenie pierwszej wersji oprogramowania do wglądu klienta, testowanie | Prototyp systemu "Dziekanat", Zestaw testów automatycznych |
 | Przekazania systemu (_Transition phase_) | 1 | Początek: 10.06.2018. Koniec: 10.06.2018. | Przekazanie gotowego produktu klientowi, trening, testy akceptacyjne | Działający system "Dziekanat" wraz z dokumentacją, Szkolenia klienta |
 
 ### 3.1. Cele poszczególnych iteracji
