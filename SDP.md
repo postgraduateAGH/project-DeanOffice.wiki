@@ -7,7 +7,7 @@ Celem niniejszego dokumentu jest wyznaczenie ról poszczególnych uczestników p
  | Pojęcie | Definicja |
  |---------|-----------|
  | SDP | Software Development Plan - dokument opisujący najważniejsze czynności i procedury w poszczególnych fazach budowy aplikacji. Uwzględnia on też strukturę i podział prac w zespole, który pracuje nad systemem |
- | PoC | Product of Concept - wstępny szablon aplikacji/proponowanego rozwiązania |
+ | PoC | Proof of Concept - wstępny szablon aplikacji/proponowanego rozwiązania |
  | Przypadek użycia | Przedstawia interakcję pomiędzy aktorem (użytkownikiem systemu), który inicjuje zdarzenie oraz samym systemem jako sekwencję prostych kroków |
  | Testy akceptacyjne (UAT)| Testy, których celem nie jest wykrycie błędów, a jedynie uzyskanie formalnego potwierdzenia wykonania oprogramowania odpowiedniej jakości |
 
@@ -86,7 +86,7 @@ Technika w dużej części opiera się na ideach testowych. Jest to pomysł na w
 Testowanie naszej aplikacji będzie w dużej mierze wykonywane za pomocą testów eksploracyjnych, ze względu na to że dają one na początku dużo informacji o działaniu całego systemu i o tym gdzie pojawiają się ewentualne braki.
 
 ### 4.4.2 Testy funkcjonalne
-Testy funkcjonalne nazywanie również testami czarnej skrzynki są testami, w których osoba testująca nie ma dostępu do informacji na temat tego, jak nasz program jest zbudowany wykonywane są przez osoby inne niż te, które stworzył program. opierane są na założeniach funkcjonalnych. W systemie dziekanatowym za pomocą testów funkcjonalnych będzie można zbadać poprawność zaimplementowanych rozwiązań
+Testy funkcjonalne, nazywane również testami czarnej skrzynki, są testami, w których osoba testująca nie ma dostępu do informacji na temat tego, jak nasz program jest zbudowany wykonywane są przez osoby inne niż te, które stworzył program. opierane są na założeniach funkcjonalnych. W systemie dziekanatowym za pomocą testów funkcjonalnych będzie można zbadać poprawność zaimplementowanych rozwiązań
 
 ### 4.3 Testy akceptacyjne użytkownika (UAT)
 
