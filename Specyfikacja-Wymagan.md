@@ -42,11 +42,18 @@ _Nasz Dziekanat_ to wysokiej klasy system informatyczny stworzony aby ułatwić 
 ## Słownik
 
 ## Aktor
-(Aktor? Aktorów mamy w diagramie, ale może trzeba opisać jakoś sensowniej?)
+Wyróżniono czterech aktorów, którzy używają/wchodzą w skład systemu _Nasz Dziekanat_:
+- Pracownik Administracyjny
+- Prowadzący
+- Student
+- Zamknięcie semestru jako aktor abstrakcyjny.
+
 ### Diagram przypadków użycia
+Poniższy diagram przedstawia wszystkie przypadki użycia  zidentyfikowane na tym etapie projektu.
 ![aktorzy](https://lh6.googleusercontent.com/40YphdtotkEjWGYDnBwVWJxhf3S9nMZ0DmHF2gFLv75rGAWsrRSrQ_q5hL7URGJ_Z49P9PocsDYMAQ9vp_X3=w1366-h662-rw)
 ### Przypadki użycia
-
+Każdy aktor ma przypisanych kilka przypadków użycia systemu.
+Przypadki użycia zostały wymienione na podstawie opisu oraz konsultacji z Klientem.
 [Przypadki użycia - link](https://drive.google.com/file/d/1w7Ee7Qyl7E4Myw30sWgfKCsJhpbxUD3l/view?usp=sharing)
 
 ### Mockupy
