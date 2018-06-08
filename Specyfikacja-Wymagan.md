@@ -59,4 +59,5 @@ Pod poniższym linkiem zamieszczono dokumentację uwzględniającą:
 - ogólne zestawienie pozostałych przypadków użycia, które będą rozwijane w kolejnych fazach projektu.
 
 Dokumentacja została utworzona przy pomocy programu Visual Paradigm.
+
 [requirements](https://drive.google.com/file/d/1TI8ncyq524aGSnp_IHWg2kSgTUYQRUmg/view?usp=sharing)
