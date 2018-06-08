@@ -46,7 +46,7 @@ Wyróżniono czterech aktorów, którzy używają/wchodzą w skład systemu _Nas
 - Pracownik Administracyjny
 - Prowadzący
 - Student
-- Zamknięcie semestru jako aktor abstrakcyjny.
+- Zamknięcie semestru jako użytkownik abstrakcyjny.
 
 ### Diagram przypadków użycia
 Poniższy diagram przedstawia wszystkie przypadki użycia  zidentyfikowane na tym etapie projektu.
@@ -54,6 +54,7 @@ Poniższy diagram przedstawia wszystkie przypadki użycia  zidentyfikowane na ty
 ### Przypadki użycia
 Każdy aktor ma przypisanych kilka przypadków użycia systemu.
 Przypadki użycia zostały wymienione na podstawie opisu oraz konsultacji z Klientem.
+
 [Przypadki użycia - link](https://drive.google.com/file/d/1w7Ee7Qyl7E4Myw30sWgfKCsJhpbxUD3l/view?usp=sharing)
 
 ### Mockupy
