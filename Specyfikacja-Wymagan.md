@@ -44,7 +44,7 @@ _Nasz Dziekanat_ to wysokiej klasy system informatyczny stworzony aby ułatwić 
 ## Aktor
 (Aktor? Aktorów mamy w diagramie, ale może trzeba opisać jakoś sensowniej?)
 ### Diagram przypadków użycia
-(in progress)
+![](https://drive.google.com/file/d/140qfUbcL7essDr5sBJsKgsxb9vKDvcHt/view?usp=sharing)
 ### Przypadki użycia
 
 [use cases](https://drive.google.com/file/d/1w7Ee7Qyl7E4Myw30sWgfKCsJhpbxUD3l/view?usp=sharing)
