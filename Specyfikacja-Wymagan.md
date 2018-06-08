@@ -55,5 +55,8 @@ Pod poniższym linkiem zamieszczono dokumentację uwzględniającą:
   * Wydrukuj oceny studenta (aktor: Pracownik Administracyjny)
   * Wpisz studentowi ocenę z przedmiotu (aktor: Prowadzący)
   * Sprawdź swoją ocenę (aktor: Student)
+- scenariusze testowe dla wyżej wymienionych przypadków użycia
+- ogólne zestawienie pozostałych przypadków użycia, które będą rozwijane w kolejnych fazach projektu.
 
+Dokumentacja została utworzona przy pomocy programu Visual Paradigm.
 [requirements](https://drive.google.com/file/d/1TI8ncyq524aGSnp_IHWg2kSgTUYQRUmg/view?usp=sharing)
