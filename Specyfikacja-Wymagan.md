@@ -46,4 +46,4 @@ _Nasz Dziekanat_ to wysokiej klasy system informatyczny stworzony aby ułatwić 
 ### Diagram przypadków użycia
 (in progress)
 ### Przypadki użycia
-(tutaj będzie tabelka z pdfami z vpp)
+link do pliku
