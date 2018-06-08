@@ -54,6 +54,12 @@ Poniższy diagram przedstawia wszystkie przypadki użycia  zidentyfikowane na ty
 ### Przypadki użycia
 Każdy aktor ma przypisanych kilka przypadków użycia systemu.
 Przypadki użycia zostały wymienione na podstawie opisu oraz konsultacji z Klientem.
+Pod poniższym linkiem zamieszczono dokumentację uwzględniającą:
+- diagramy sekwencji dla poniższych przypadków użycia:
+  * Wydrukuj oceny studenta (aktor: Pracownik Administracyjny)
+  * Wpisz studentowi ocenę z przedmiotu (aktor: Prowadzący)
+  * Sprawdź swoją ocenę (aktor: Student)
+- poszczególne kroki, które zostały przewidziane w danym przypadku użycia wraz z oczekiwanym rezultatem (przypadki testowe)
 
 [Przypadki użycia - link](https://drive.google.com/file/d/1w7Ee7Qyl7E4Myw30sWgfKCsJhpbxUD3l/view?usp=sharing)
 
