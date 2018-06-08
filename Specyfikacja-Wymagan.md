@@ -47,7 +47,7 @@ _Nasz Dziekanat_ to wysokiej klasy system informatyczny stworzony aby ułatwić 
 (in progress)
 ### Przypadki użycia
 
-[use cases](https://drive.google.com/file/d/1TI8ncyq524aGSnp_IHWg2kSgTUYQRUmg/view?usp=sharing)
+[use cases](https://drive.google.com/file/d/1w7Ee7Qyl7E4Myw30sWgfKCsJhpbxUD3l/view?usp=sharing)
 
 ### Mockupy
-[requirements](https://drive.google.com/file/d/1w7Ee7Qyl7E4Myw30sWgfKCsJhpbxUD3l/view?usp=sharing)
+[requirements](https://drive.google.com/file/d/1TI8ncyq524aGSnp_IHWg2kSgTUYQRUmg/view?usp=sharing)
