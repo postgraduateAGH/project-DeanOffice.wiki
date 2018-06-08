@@ -26,8 +26,6 @@ Logiczny widok systemu sklada się z trzech komponentów:
 * danych przechowywanych w odpowiednim formacie
 * logika biznesowa
 
-![UML Class Diagram](https://github.com/MWO-team2/Dziekanat/blob/documentation/docs/DeanOffice.png)
-
 ## 4. Model implementacji
 
 ## 5. Model wdrożenia
