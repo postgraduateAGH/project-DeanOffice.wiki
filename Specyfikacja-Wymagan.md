@@ -74,4 +74,8 @@ Pod poniższym linkiem zamieszczono dokumentację uwzględniającą:
 
 Dokumentacja została utworzona przy pomocy programu Visual Paradigm.
 
+Przykładowa makieta 
+![makieta](https://lh4.googleusercontent.com/txGyQZlUsx4Qnv6dzBcwYQ4aOYxKIBg_xTHiFVgPm_7079jtz6bKfXpTq7JsIUHZZB_rijjwmmfcEEe_cn9Q=w1366-h613)
+
+
 [Makiety i przypadki testowe - link](https://drive.google.com/file/d/1TI8ncyq524aGSnp_IHWg2kSgTUYQRUmg/view?usp=sharing)
