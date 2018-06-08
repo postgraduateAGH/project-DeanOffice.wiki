@@ -61,6 +61,8 @@ Pod poniższym linkiem zamieszczono dokumentację uwzględniającą:
   * Sprawdź swoją ocenę (aktor: Student)
 - poszczególne kroki, które zostały przewidziane w danym przypadku użycia wraz z oczekiwanym rezultatem (przypadki testowe)
 
+Dokumentacja została utworzona przy pomocy programu Visual Paradigm.
+
 [Przypadki użycia - link](https://drive.google.com/file/d/1w7Ee7Qyl7E4Myw30sWgfKCsJhpbxUD3l/view?usp=sharing)
 
 ### Mockupy
@@ -74,7 +76,7 @@ Pod poniższym linkiem zamieszczono dokumentację uwzględniającą:
 
 Dokumentacja została utworzona przy pomocy programu Visual Paradigm.
 
-Przykładowa makieta 
+**Przykładowa makieta** (aktor: Student, Sprawdź swoją ocenę)
 ![makieta](https://lh4.googleusercontent.com/txGyQZlUsx4Qnv6dzBcwYQ4aOYxKIBg_xTHiFVgPm_7079jtz6bKfXpTq7JsIUHZZB_rijjwmmfcEEe_cn9Q=w1366-h613)
 
 
