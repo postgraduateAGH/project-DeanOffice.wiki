@@ -50,7 +50,7 @@ Wyróżniono czterech aktorów, którzy używają/wchodzą w skład systemu _Nas
 
 ### Diagram przypadków użycia
 Poniższy diagram przedstawia wszystkie przypadki użycia  zidentyfikowane na tym etapie projektu.
-![aktorzy](https://lh6.googleusercontent.com/40YphdtotkEjWGYDnBwVWJxhf3S9nMZ0DmHF2gFLv75rGAWsrRSrQ_q5hL7URGJ_Z49P9PocsDYMAQ9vp_X3=w1366-h662-rw)
+![aktorzy](https://lh6.googleusercontent.com/jC9lyyw8yc8BDEBNFF1y-zpuGgCu51gk8CYwmkQYLFwSlgUMw0z89LNSW1V-PIxBt6LnRWTNp-FM0rCjWZNG=w1366-h662-rw)
 ### Przypadki użycia
 Każdy aktor ma przypisanych kilka przypadków użycia systemu.
 Przypadki użycia zostały wymienione na podstawie opisu oraz konsultacji z Klientem.
