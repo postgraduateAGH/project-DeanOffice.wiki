@@ -39,8 +39,6 @@ _Nasz Dziekanat_ to wysokiej klasy system informatyczny stworzony aby ułatwić 
 2. Konserwacja systemu jest dozwolona w wybrane weekendy (w zależności od terminów zjazdów studentów zaocznych, ale nie powinna zająć więcej niż 24h.
 3. Największa dostępność systemu jest wymagana w okolicach konca semestru. W takim okresie prace konserwacyjne nie są dozwolone.
 
-## Słownik
-
 ## Aktor
 Wyróżniono czterech aktorów, którzy używają/wchodzą w skład systemu _Nasz Dziekanat_:
 - Pracownik Administracyjny
