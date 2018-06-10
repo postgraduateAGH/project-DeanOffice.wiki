@@ -119,6 +119,7 @@ Będą one polegały na przetestowaniu poszczególnych funkcjonalności systemu,
 * Klient rejestruje się w systemie i loguje się jako Prowadzący, po czym wpisuje Studentowi ocenę z przedmiotu
 * Klient rejestruje się w systemie i loguje się jako Student, po czym sprawdza swoje oceny
 * Klient rejestruje się w systemie i loguje się jako Pracownik Administracyjny, po czym drukuje oceny Studenta
+
 W przypadku jakichkolwiek zastrzeżeń Klienta aplikacja zostanie poprawiona tak, aby Klient czuł się w pełni usatysfakcjonowany.
 Jeśli Klient nie będzie miał uwag krytycznych, zostanie z nim podpisany protokół odbioru produktu. 
 W przypadku zastrzeżeń co do jakości 
