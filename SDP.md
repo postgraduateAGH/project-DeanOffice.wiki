@@ -110,6 +110,15 @@ Testy Funkcjonalne oraz eksploracyjne będą wykonywane na samym początku oraz 
 ### 4.7 Przygotowanie zasobów potrzebnych do testowania
 
 ## 5. Plan akceptacji produktu
-(dokończyć)
 Kryteria akceptacji produktu określają co dokładnie musi zostać wytworzone, żeby projekt można było uznać za zamknięty. Są to warunki, których spełnienie jest niezbędne, aby produkt został zaakceptowany, a projekt zakończony.
 Kryteria akceptacji wraz z opisem zakresu produktu stanowią ważny element deklaracji zakresu projektu, ponieważ ich brak czy nieprecyzyjność może mieć wpływ na przeciąganie się projektu w czasie.
+
+W dniu 10.06.2018. produkt końcowy, czyli aplikacja "Dziekanat" w wersji 1.0 zostanie zaprezentowana klientowi.
+Podczas prezentacji będą miały miejsce testy akceptacyjne z klientem w celu uzyskania formalnego potwierdzenia wykonania oprogramowania odpowiedniej jakości.
+Będą one polegały na przetestowaniu poszczególnych funkcjonalności systemu, tj.: 
+* Klient rejestruje się w systemie i loguje się jako Prowadzący, po czym wpisuje Studentowi ocenę z przedmiotu
+* Klient rejestruje się w systemie i loguje się jako Student, po czym sprawdza swoje oceny
+* Klient rejestruje się w systemie i loguje się jako Pracownik Administracyjny, po czym drukuje oceny Studenta
+W przypadku jakichkolwiek zastrzeżeń Klienta aplikacja zostanie poprawiona tak, aby Klient czuł się w pełni usatysfakcjonowany.
+Jeśli Klient nie będzie miał uwag krytycznych, zostanie z nim podpisany protokół odbioru produktu. 
+W przypadku zastrzeżeń co do jakości 
