@@ -109,17 +109,22 @@ Testy Funkcjonalne oraz eksploracyjne będą wykonywane na samym początku oraz 
 
 ### 4.7 Przygotowanie zasobów potrzebnych do testowania
 
+Do testowania aplikacji Dziekanat niezbędne będą następujące zasoby:
+* komputer klasy PC lub laptop spełniający minimalne wymagania sprzętowe określone w punkcie 7.2 dokumentu Wizja
+* system operacyjny Windows w wersji co najmniej Vista lub Mac OS X w wersji co najmniej 10.1
+* przeglądarka internetowa obsługująca CSS3 oraz HTML5
+* monitor o rozdzielczości co najmniej 1280 x 800 (WXGA)
+
 ## 5. Plan akceptacji produktu
 Kryteria akceptacji produktu określają co dokładnie musi zostać wytworzone, żeby projekt można było uznać za zamknięty. Są to warunki, których spełnienie jest niezbędne, aby produkt został zaakceptowany, a projekt zakończony.
 Kryteria akceptacji wraz z opisem zakresu produktu stanowią ważny element deklaracji zakresu projektu, ponieważ ich brak czy nieprecyzyjność może mieć wpływ na przeciąganie się projektu w czasie.
 
-W dniu 10.06.2018. produkt końcowy, czyli aplikacja "Dziekanat" w wersji 1.0 zostanie zaprezentowana klientowi.
-Podczas prezentacji będą miały miejsce testy akceptacyjne z klientem w celu uzyskania formalnego potwierdzenia wykonania oprogramowania odpowiedniej jakości.
+W dniu 10.06.2018. produkt końcowy, czyli aplikacja "Dziekanat" w wersji 1.0 zostanie zaprezentowana Klientowi.
+Podczas prezentacji będą miały miejsce testy akceptacyjne z Klientem w celu uzyskania formalnego potwierdzenia wykonania oprogramowania odpowiedniej jakości.
 Będą one polegały na przetestowaniu poszczególnych funkcjonalności systemu, tj.: 
 * Klient rejestruje się w systemie i loguje się jako Prowadzący, po czym wpisuje Studentowi ocenę z przedmiotu
 * Klient rejestruje się w systemie i loguje się jako Student, po czym sprawdza swoje oceny
 * Klient rejestruje się w systemie i loguje się jako Pracownik Administracyjny, po czym drukuje oceny Studenta
 
-W przypadku jakichkolwiek zastrzeżeń Klienta aplikacja zostanie poprawiona tak, aby Klient czuł się w pełni usatysfakcjonowany.
-Jeśli Klient nie będzie miał uwag krytycznych, zostanie z nim podpisany protokół odbioru produktu. 
-W przypadku zastrzeżeń co do jakości 
+W przypadku jakichkolwiek zastrzeżeń Klienta aplikacja zostanie poprawiona tak, aby czuł się on w pełni usatysfakcjonowany.
+Jeśli Klient nie będzie miał uwag krytycznych, zostanie z nim podpisany protokół odbioru produktu i ustalone zostaną szczegóły co do płatności.
