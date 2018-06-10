@@ -147,10 +147,7 @@ Nie wspieramy żadnej z wersji systemu operacyjnego Linux. Aplikacja Dziekanat d
  |------|----------|-------| 
 | Procesor | 800 MHz | 1 GHz |
 | Pamięć RAM | 512 MB | 1 GB |
-| Karta graficzna | Super VGA | WDDM 1.0 |
-|                 |           | 32 bity kolorów |
-|                 |           | DirectX 9.0 |
-|                 |           | Pixel Shader 2.0 |
+| Karta graficzna | Super VGA | WDDM 1.0, 32 bity kolorów, DirectX 9.0, Pixel Shader 2.0 |
 
 Wymagania powyższe pokrywają się z wymaganiami dla systemu operacyjnego Windows Vista.
 
