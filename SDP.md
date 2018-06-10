@@ -127,4 +127,4 @@ Będą one polegały na przetestowaniu poszczególnych funkcjonalności systemu,
 * Klient rejestruje się w systemie i loguje się jako Pracownik Administracyjny, po czym drukuje oceny Studenta
 
 W przypadku jakichkolwiek zastrzeżeń Klienta aplikacja zostanie poprawiona tak, aby czuł się on w pełni usatysfakcjonowany.
-Jeśli Klient nie będzie miał uwag krytycznych, zostanie z nim podpisany protokół odbioru produktu i ustalone zostaną szczegóły co do płatności :-)
+Jeśli Klient nie będzie miał uwag krytycznych, przekazana mu zostanie pełna dokumentacja projektowa, podpisany z nim  zostanie protokół odbioru produktu i ustalone szczegóły co do płatności :-)
