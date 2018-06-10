@@ -141,6 +141,19 @@ Dziekanat powinien działać prawidłowo pod każdą wersją Windows począwszy 
 
 Nie wspieramy żadnej z wersji systemu operacyjnego Linux. Aplikacja Dziekanat działa prawidłowo w niektórych wersjach systemu Linux, ale podkreślamy, że aplikacja nie była testowana w tym środowisku, w związku z czym nie będziemy w stanie zaoferować pomocy w razie zaistnienia niedogodności.
 
+**Wymagania sprzętowe**
+
+| Podzespół komputera | Minimalne | Rekomendowane |
+ |------|----------|-------| 
+| Procesor | 800 MHz | 1 GHz |
+| Pamięć RAM | 512 MB | 1 GB |
+| Karta graficzna | Super VGA | WDDM 1.0 |
+|                 |           | 32 bity kolorów |
+|                 |           | DirectX 9.0 |
+|                 |           | Pixel Shader 2.0 |
+
+Wymagania powyższe pokrywają się z wymaganiami dla systemu operacyjnego Windows Vista.
+
 ## 8. Wymagania stawiane dokumentacji
 Dokumentacja ma opisywać zagadnienia w sposób zrozumiały dla odbiorcy. Dokumentacja może być modyfikowana w razie potrzeby w celu odzwierciedlenia aktualnego stanu projektu oraz wymagań Klienta.
 
